@@ -1926,6 +1926,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
       <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.24.0/Battery-Sensei.pkg" sparkle:edSignature="3R2KxnjBm9UBU6mPQ8sE2glM3lX6fxsSQWQLE2sQIFI4xv5/6vQEiXgOBaa06Zid1U/KQSG7Z0xAnQ51ImPCBA==" length="27496126" type="application/octet-stream"></enclosure>
     </item>
+    <item>
+      <title>Version 1.24.1</title>
+      <pubDate>Mon, 07 Dec 2026 11:39:32 +0000</pubDate>
+      <sparkle:version>120</sparkle:version>
+      <sparkle:shortVersionString>1.24.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:installationType>package</sparkle:installationType>
+      <description><![CDATA[
+<h1>1.24.1</h1>
+<h2>Security hardening</h2>
+<ul>
+<li>Upgraded Sparkle updater framework to 2.10.1 and enabled EdDSA-signed update feed verification (<code>SURequireSignedFeed</code> + <code>SUVerifyUpdateBeforeExtraction</code>).</li>
+<li>Hardened the privileged Low Power Mode XPC helper to verify callers atomically via kernel audit tokens (<code>NSXPCConnection.setCodeSigningRequirement</code>).</li>
+</ul>
+<p>Marketing 1.24.0 → 1.24.1, build 119 → 120.</p>
+]]></description>
+      <enclosure
+        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.24.1/Battery-Sensei.pkg"
+        sparkle:edSignature="+tJTxL6vv0KxHogaYkgkWY6dUSdlgGI+FbI4OZlDqMLzzCtx3e0luDmdSoeTn7Szggywnpx7MEnTXE7J8ouLAg=="
+        length="27485229"
+        type="application/octet-stream" />
+    </item>
+
 
 
 
@@ -2008,6 +2031,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: iMKszS+y5tEjX4c8XEnqbOhFd1UCBsN4lnXJuVOyWbnWx3wpmfd5njpI0P0HqQSnYZqpISw+4ex/j03QknYZBQ==
-length: 162327
+edSignature: 0iR1LykCN/lX5J/XW+CRgt7SfjZY/ayiee46UF/p7aawzXGdNrT9nA308vyAs57jLhJ4KcnUWqDWSEKUc0IuAg==
+length: 163529
 -->
