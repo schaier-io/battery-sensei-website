@@ -9,7 +9,7 @@
  *     based on the requesting IP). `?country=XX` overrides for testing/dev.
  *  2. The server POSTs to Polar's checkouts endpoint with the yearly
  *     product id AND (when configured) the lifetime product id in parallel.
- *     Polar returns checkout objects with `total_amount`, `subtotal_amount`,
+ *     Polar returns checkout objects with `total_amount`, `net_amount`,
  *     `tax_amount`, and `currency` — those are the values the buyer will see.
  *     For the lifetime product we additionally resolve the configured code → discount
  *     UUID and pass `discount_id` so the returned total reflects the actual
@@ -67,7 +67,7 @@ import { BLACK_FRIDAY_CODE, lifetimeDiscountCodes } from '../lib/black-friday.js
  * if a call site loses the pin, or if the pin nears the date Polar
  * removes it.
  */
-const POLAR_API_VERSION = '2026-04'
+const POLAR_API_VERSION = '2026-10'
 
 const POLAR_API_BASE = 'https://api.polar.sh/v1'
 const POLAR_TIMEOUT_MS = 4_000
@@ -370,7 +370,7 @@ function formatAmount(cents: number, currency: string): string {
 
 type PolarCheckout = {
   currency?: string
-  subtotal_amount?: number
+  net_amount?: number
   tax_amount?: number
   total_amount?: number
 }
@@ -383,7 +383,7 @@ async function fetchCheckoutPreview(
   currency?: 'usd' | 'eur' | 'czk' | null,
 ): Promise<PolarCheckout | 'rejected' | null> {
   const body: Record<string, unknown> = {
-    product_id: productId,
+    products: [productId],
     customer_billing_address: { country },
   }
   if (discountId) body.discount_id = discountId
@@ -440,14 +440,14 @@ async function fetchCheckoutPreview(
 
 function isValidCheckout(c: PolarCheckout | 'rejected' | null): c is PolarCheckout & {
   total_amount: number
-  subtotal_amount: number
+  net_amount: number
   currency: string
 } {
   return (
     !!c &&
     typeof c === 'object' &&
     typeof c.total_amount === 'number' &&
-    typeof c.subtotal_amount === 'number' &&
+    typeof c.net_amount === 'number' &&
     typeof c.currency === 'string'
   )
 }
@@ -503,9 +503,9 @@ async function fetchPolarPreview(
   //   1. yearly support (no discount)
   //   2. lifetime WITHOUT discount — gives us the full price for the
   //      strikethrough anchor. Polar's checkout response sets
-  //      `subtotal_amount` to the AFTER-discount value when discount_id
+  //      `net_amount` to the AFTER-discount value when discount_id
   //      is passed, so using one call with discount_id and reading
-  //      subtotal as "original" would show the same value as the
+  //      net_amount as "original" would show the same value as the
   //      discounted total (which is the bug this two-call shape fixes).
   //   3. lifetime WITH ZENMODE discount — the discounted headline.
   //
@@ -550,7 +550,7 @@ async function fetchPolarPreview(
     currency: quotedCurrency,
     amount: yearlyCheckout.total_amount / 100,
     formatted: formatAmount(yearlyCheckout.total_amount, quotedCurrency),
-    subtotal_formatted: formatAmount(yearlyCheckout.subtotal_amount, quotedCurrency),
+    subtotal_formatted: formatAmount(yearlyCheckout.net_amount, quotedCurrency),
     tax_formatted: tax > 0 ? formatAmount(tax, quotedCurrency) : '',
     tax_cents: tax,
     has_tax: tax > 0,

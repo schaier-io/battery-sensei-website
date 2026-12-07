@@ -62,7 +62,7 @@ describe('GET /api/price Black Friday campaign', () => {
       const body = JSON.parse(String(init?.body)) as { discount_id?: string }
       const total = body.discount_id === 'bf-id' ? 1000 : body.discount_id === 'launch-id' ? 1700 : 2000
       return new Response(
-        JSON.stringify({ total_amount: total, subtotal_amount: total, tax_amount: 0, currency: 'usd' }),
+        JSON.stringify({ total_amount: total, net_amount: total, tax_amount: 0, currency: 'usd' }),
         { status: 201 },
       )
     }))
@@ -134,7 +134,7 @@ describe('GET /api/price Black Friday campaign', () => {
       }
       const body = JSON.parse(String(init?.body)) as { discount_id?: string }
       const total = body.discount_id ? 1500 : 2000
-      return new Response(JSON.stringify({ total_amount: total, subtotal_amount: total, tax_amount: 0, currency: 'usd' }), { status: 201 })
+      return new Response(JSON.stringify({ total_amount: total, net_amount: total, tax_amount: 0, currency: 'usd' }), { status: 201 })
     }))
 
     const lifetime = await lifetimeFor('BR')
@@ -185,7 +185,7 @@ describe('GET /api/price Black Friday campaign', () => {
       }
       const body = JSON.parse(String(init?.body)) as { discount_id?: string }
       const total = body.discount_id ? 1020 : 2000
-      return new Response(JSON.stringify({ total_amount: total, subtotal_amount: total, tax_amount: 0, currency: 'usd' }), { status: 201 })
+      return new Response(JSON.stringify({ total_amount: total, net_amount: total, tax_amount: 0, currency: 'usd' }), { status: 201 })
     }))
 
     const lifetime = await lifetimeFor('CL')
@@ -217,7 +217,7 @@ describe('GET /api/price Black Friday campaign', () => {
       const body = JSON.parse(String(init?.body)) as { discount_id?: string }
       if (body.discount_id === 'BFH-id') return new Response('{}', { status: 422 })
       const total = body.discount_id === 'LAUNCHH-id' ? 1700 : 2000
-      return new Response(JSON.stringify({ total_amount: total, subtotal_amount: total, tax_amount: 0, currency: 'usd' }), { status: 201 })
+      return new Response(JSON.stringify({ total_amount: total, net_amount: total, tax_amount: 0, currency: 'usd' }), { status: 201 })
     }))
 
     const lifetime = await lifetimeFor('UY')
@@ -235,10 +235,10 @@ describe('GET /api/price Black Friday campaign', () => {
         const q = url.searchParams.get('query') ?? ''
         return new Response(JSON.stringify({ items: [{ id: `${q}-id`, code: q }] }), { status: 200 })
       }
-      const body = JSON.parse(String(init?.body)) as { product_id: string; discount_id?: string }
-      if (body.product_id === 'lifetime') lifetimeCalls.push(body.discount_id)
+      const body = JSON.parse(String(init?.body)) as { products: string[]; discount_id?: string }
+      if (body.products?.[0] === 'lifetime') lifetimeCalls.push(body.discount_id)
       if (body.discount_id) return new Response('{}', { status: 422 })
-      return new Response(JSON.stringify({ total_amount: 2000, subtotal_amount: 2000, tax_amount: 0, currency: 'usd' }), { status: 201 })
+      return new Response(JSON.stringify({ total_amount: 2000, net_amount: 2000, tax_amount: 0, currency: 'usd' }), { status: 201 })
     }))
 
     const lifetime = await lifetimeFor('PY')
@@ -261,7 +261,7 @@ describe('GET /api/price Black Friday campaign', () => {
       checkoutPosts++
       const body = JSON.parse(String(init?.body)) as { discount_id?: string }
       if (body.discount_id) return new Response(JSON.stringify('rejected'), { status: 200 })
-      return new Response(JSON.stringify({ total_amount: 2000, subtotal_amount: 2000, tax_amount: 0, currency: 'usd' }), { status: 201 })
+      return new Response(JSON.stringify({ total_amount: 2000, net_amount: 2000, tax_amount: 0, currency: 'usd' }), { status: 201 })
     }))
 
     await lifetimeFor('BO')

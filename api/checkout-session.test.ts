@@ -113,7 +113,7 @@ describe('checkout session currency', () => {
     // recorded calls, not inside the mock: production wraps these fetches
     // in try/catch, which would swallow an assertion thrown in there.
     for (const [, init] of fetchMock.mock.calls) {
-      expect(new Headers(init?.headers).get('polar-version')).toBe('2026-04')
+      expect(new Headers(init?.headers).get('polar-version')).toBe('2026-10')
     }
   })
 

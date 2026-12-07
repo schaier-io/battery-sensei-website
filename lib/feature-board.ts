@@ -225,7 +225,7 @@ export function voterHash(licenseKey: string): string {
  * if a call site loses the pin, or if the pin nears the date Polar
  * removes it.
  */
-const POLAR_API_VERSION = '2026-04'
+const POLAR_API_VERSION = '2026-10'
 
 const POLAR_VALIDATE_TIMEOUT_MS = 15_000
 /** Read-only checks tolerate a day-old validation. */
