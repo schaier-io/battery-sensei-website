@@ -1,7 +1,6 @@
-<?xml version="1.0" standalone="yes"?>
-<rss version="2.0"
-     xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"
-     xmlns:dc="http://purl.org/dc/elements/1.1/">
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
   <channel>
     <title>Battery Sensei</title>
     <link>https://www.battery-sensei.app/appcast.xml</link>
@@ -29,11 +28,7 @@
 <p>Five languages. macOS 14 or later. Apple Silicon or Intel.</p>
 <p>Drag it into Applications.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.0.0/Battery-Sensei.pkg"
-        sparkle:edSignature="DpWjDpcXpb2uZXuRzqvucpHZ2PSR9MLxUzITzygG1BEaippy9qoC2VFaF+H15puYpOHPgyZdXIqJrBntIiwbCA=="
-        length="20491997"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.0.0/Battery-Sensei.pkg" sparkle:edSignature="DpWjDpcXpb2uZXuRzqvucpHZ2PSR9MLxUzITzygG1BEaippy9qoC2VFaF+H15puYpOHPgyZdXIqJrBntIiwbCA==" length="20491997" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.1.0</title>
@@ -55,11 +50,7 @@
 <li>Live &quot;N min left&quot; countdown actually counts down now.</li>
 </ul>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.1.0/Battery-Sensei.pkg"
-        sparkle:edSignature="O19AkzCUXIbHQTmnzqZw9DSAudAUmNtRvTZeTI9EZaloCfiZ+N0GBJFgBa8CPrpdK5m+u/gLlGjsJhFuTSH7AQ=="
-        length="20497999"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.1.0/Battery-Sensei.pkg" sparkle:edSignature="O19AkzCUXIbHQTmnzqZw9DSAudAUmNtRvTZeTI9EZaloCfiZ+N0GBJFgBa8CPrpdK5m+u/gLlGjsJhFuTSH7AQ==" length="20497999" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.1.1</title>
@@ -73,11 +64,7 @@
 <p>Sparkle now downloads and installs updates silently. You won&#x27;t see another &quot;Install update?&quot; prompt unless you opt out in the dialog.</p>
 <p>Two layout fixes: the Activate Pro button matches the Buy button&#x27;s height again, and the Latest forecast card aligns to one column instead of three.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.1.1/Battery-Sensei.pkg"
-        sparkle:edSignature="b1dGmyape2VXWf8mY3xGvj5CoY/9CLZ//+mrX7Q+x4n8UsFktdsVr+F4+wrCgsD2MWLvAJKH54pM3Qej87QDCg=="
-        length="20497510"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.1.1/Battery-Sensei.pkg" sparkle:edSignature="b1dGmyape2VXWf8mY3xGvj5CoY/9CLZ//+mrX7Q+x4n8UsFktdsVr+F4+wrCgsD2MWLvAJKH54pM3Qej87QDCg==" length="20497510" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.2.0</title>
@@ -92,11 +79,7 @@
 <p>Click &quot;Open Sensei &amp; activate&quot; on the thank-you page and the app opens with your license key already typed in. You click Activate. That&#x27;s it. No more copy-paste from the email.</p>
 <p>Also: the in-app Buy button now drops you straight into the checkout flow instead of bouncing through the marketing page.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.0/Battery-Sensei.pkg"
-        sparkle:edSignature="Umc4Wh2xDBaHena+F6JIooaKMUlJsF4eXCqFDN8Zlm7lkvfwKHKL2izKvjrQpHwEZKIP1q6uSBb/l+9gla7HAw=="
-        length="20501056"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.0/Battery-Sensei.pkg" sparkle:edSignature="Umc4Wh2xDBaHena+F6JIooaKMUlJsF4eXCqFDN8Zlm7lkvfwKHKL2izKvjrQpHwEZKIP1q6uSBb/l+9gla7HAw==" length="20501056" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.2.1</title>
@@ -111,11 +94,7 @@
 <p>The &quot;Install and Relaunch&quot; window now actually comes to the front when Sparkle has an update ready. Previously the app was a menu-bar accessory and the prompt could be born behind whatever you were doing.</p>
 <p>Activating a new license no longer risks leaving you locked out. The new key gets activated first; the old one only releases if the new one succeeds. Network blip, typo, cancelled mid-flow — your existing license stays put. The sheet now shows a small warning when you&#x27;re about to swap.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.1/Battery-Sensei.pkg"
-        sparkle:edSignature="KCPul0/ceF8qUQ5Udux/dxVCpRkMLGctFgynbeWSwuaJzzZ0dtwv85Y1eQqYetjeH5YmODjRdSU1NFkjUZjHDg=="
-        length="20514291"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.1/Battery-Sensei.pkg" sparkle:edSignature="KCPul0/ceF8qUQ5Udux/dxVCpRkMLGctFgynbeWSwuaJzzZ0dtwv85Y1eQqYetjeH5YmODjRdSU1NFkjUZjHDg==" length="20514291" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.2.2</title>
@@ -133,11 +112,7 @@
 <p>License section: Manage Subscription is now a proper accent link with hover, matching how Manage Activations already looks in the activation sheet. Remove from this Mac stays a bordered button — destructive actions earn deliberate buttons.</p>
 <p>Activating a different license key no longer risks locking you out. The new key is activated first; the old one only releases if that succeeds. Failed network, typo, sheet cancellation — your existing license stays put. The activation sheet shows a small warning banner when you&#x27;re about to swap so you know what&#x27;s happening.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.2/Battery-Sensei.pkg"
-        sparkle:edSignature="5xXpC//dHXsVLWzAU5KHYDvTzZe8fU2dw2/gPdmWzOXawRrLaovHg2l9kTsylpWvrW9OMa2tEsTGAk9wz55IAg=="
-        length="20520548"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.2/Battery-Sensei.pkg" sparkle:edSignature="5xXpC//dHXsVLWzAU5KHYDvTzZe8fU2dw2/gPdmWzOXawRrLaovHg2l9kTsylpWvrW9OMa2tEsTGAk9wz55IAg==" length="20520548" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.2.3</title>
@@ -155,11 +130,7 @@
 <p>The settings window stops floating above other apps&#x27; full-screen Spaces. Click a full-screen app behind it and the settings drops behind, like every other Mac window.</p>
 <p>A few visual fit-and-finish bits: the Lifetime badge corner radius now matches the Remove button beside it, the hero card kanji watermark lights red on hover like all the other cards, and the menu-bar icon picker has a uniform battery glyph width across Percent / Time / Icon.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.3/Battery-Sensei.pkg"
-        sparkle:edSignature="QQFB2FLbavh94Or2T+c48TR/H5rzkNSDr4maXy2o6LkzHdJ18T2hO7h12LVZkvfZtmPvPPiUxBnCvUWGKosxDA=="
-        length="20544937"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.3/Battery-Sensei.pkg" sparkle:edSignature="QQFB2FLbavh94Or2T+c48TR/H5rzkNSDr4maXy2o6LkzHdJ18T2hO7h12LVZkvfZtmPvPPiUxBnCvUWGKosxDA==" length="20544937" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.2.4</title>
@@ -177,11 +148,7 @@
 <p>Removing a license from this Mac and swapping in a new key now both prompt with clear consequences. The deactivate dialog explains the activation slot returns to your pool. Activating a new key when one is already on the Mac warns that the existing license stays put if the new one fails or you cancel — no silent overwrite.</p>
 <p>First-run calendar guard surface gained a one-line hint pointing at the master switch up top, so the empty state doesn&#x27;t read as broken before you&#x27;ve enabled monitoring.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.4/Battery-Sensei.pkg"
-        sparkle:edSignature="K93gfb8eKfQseCR4LuhNHn2xkPZz5Bwfa/WCPY1NyEu+FrLocenu+DJRlC2FYixW8nfpTjV3QHZbWZPYNk6NAA=="
-        length="20581057"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.4/Battery-Sensei.pkg" sparkle:edSignature="K93gfb8eKfQseCR4LuhNHn2xkPZz5Bwfa/WCPY1NyEu+FrLocenu+DJRlC2FYixW8nfpTjV3QHZbWZPYNk6NAA==" length="20581057" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.2.5</title>
@@ -197,11 +164,7 @@
 <p>Row ordering matches the displayed number. The top-apps list now sorts by estimated battery percent — the value actually printed under each app name — instead of the per-sample energy impact score. Previously a row reading &quot;238% in the last 7 days&quot; could appear below a row reading &quot;34%&quot; because their internal impact scores ran the other way. On Intel Macs (no battery attribution), the ranking falls back to energy impact as before.</p>
 <p>24-hour and 7-day views now exclude apps that weren&#x27;t observed for most of the window. An app whose earliest sample lands more than 10% into the window — 2.4h on the day view, 16.8h on the week view — was either recently installed or only started running late, and its battery share isn&#x27;t comparable to apps that ran the whole time. The 1-hour view keeps all apps visible so fresh-launch UX still has something to show on the first tick.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.5/Battery-Sensei.pkg"
-        sparkle:edSignature="pGB7miSKQg/dBknP86F+uT5/iBGTOIRpDtYgTZCSolEHNEFTvw4Z6ZLpJbMcELNiegZnpBs4GroCDZOXp8YlBg=="
-        length="20581717"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.5/Battery-Sensei.pkg" sparkle:edSignature="pGB7miSKQg/dBknP86F+uT5/iBGTOIRpDtYgTZCSolEHNEFTvw4Z6ZLpJbMcELNiegZnpBs4GroCDZOXp8YlBg==" length="20581717" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.2.6</title>
@@ -226,11 +189,7 @@
 <li>Hover scale lift added to every button.</li>
 </ul>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.6/Battery-Sensei.pkg"
-        sparkle:edSignature="WW5gUncXtkAvHTWhjPoPyuHae6k9LJ8OuBcokCNg8cPDygThpHVSa6xWv79/KeTkwJ9IK9FoM6i8ZIeALuXmCA=="
-        length="20591848"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.6/Battery-Sensei.pkg" sparkle:edSignature="WW5gUncXtkAvHTWhjPoPyuHae6k9LJ8OuBcokCNg8cPDygThpHVSa6xWv79/KeTkwJ9IK9FoM6i8ZIeALuXmCA==" length="20591848" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.2.7</title>
@@ -247,11 +206,7 @@
 <p>The copy across every language stepped away from the marketing-deck register. &quot;Sensei intervention: successful. Copy or share the receipt when the save is too dramatic to keep private.&quot; became &quot;A small moment worth keeping. Copy or share if you&#x27;d like.&quot; The receipt summary dropped its redundant &quot;intervention: successful&quot; tail. The outcome strip carries a single word — &quot;Saved.&quot; in English, &quot;Gerettet.&quot; in German, &quot;A salvo.&quot; in Spanish, &quot;Sauvé.&quot; in French, &quot;救えた。&quot; in Japanese — beside the seal stamp. Title shortened in English and German (&quot;Rescue Receipt&quot;, &quot;Rettungsbeleg&quot;) so it doesn&#x27;t repeat &quot;Battery&quot;. The kicker above the title carries the rescue timestamp now (&quot;印 · 28 May 14:20&quot;), not a duplicate of the title in caps.</p>
 <p>Stat tile labels swapped from &quot;BATTERY&quot; / &quot;RUNWAY&quot; to &quot;Low&quot; / &quot;Left&quot; — sentence case, less business-card.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.7/Battery-Sensei.pkg"
-        sparkle:edSignature="2uiRSemyAaNZG24QVqQPjA+bwl+Z7zYBxAf4EeV8a0lKvX+NlJuVwx0HbGvejCrGkJQqVjpTyU9jD/6dOiz6DA=="
-        length="20608360"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.7/Battery-Sensei.pkg" sparkle:edSignature="2uiRSemyAaNZG24QVqQPjA+bwl+Z7zYBxAf4EeV8a0lKvX+NlJuVwx0HbGvejCrGkJQqVjpTyU9jD/6dOiz6DA==" length="20608360" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.2.8</title>
@@ -284,11 +239,7 @@
 <p>The BATTERY · SENSEI title chrome stopped being translucent. The strip previously used <code>.ultraThinMaterial</code>, which let the hero card and parchment patina bleed through even at full opacity. The top of the chrome is now a solid theme fill — only the lower ~40% fades into the parchment below, so the title region no longer overlaps the content underneath it.</p>
 <p>Marketing 1.2.7 → 1.2.8, build 48 → 49.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.8/Battery-Sensei.pkg"
-        sparkle:edSignature="4j1uxMrCfqDtI+ohVxYnLoZiJN4KZAn6ItYWKskvt4hkNSnmsDxR4AZDIMwjPtGgnF9TIiwdHmaRUwajnCmKDA=="
-        length="20625635"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.8/Battery-Sensei.pkg" sparkle:edSignature="4j1uxMrCfqDtI+ohVxYnLoZiJN4KZAn6ItYWKskvt4hkNSnmsDxR4AZDIMwjPtGgnF9TIiwdHmaRUwajnCmKDA==" length="20625635" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.2.9</title>
@@ -305,11 +256,7 @@
 <p>The Top Power-Hungry Apps info-circle next to the 24-hour and 7-day subtitle finally responds to hover. The <code>.help()</code> tooltip on a bare SwiftUI Image doesn&#x27;t always activate — the view isn&#x27;t in the responder chain so macOS often doesn&#x27;t deliver hover events. The badge is now a plain Button with a 4pt padded hit target, pointing-hand cursor on hover, a brighten on the glyph itself, and a click-to-open popover for trackpad-tap users who don&#x27;t wait for tooltip dwell.</p>
 <p>Marketing 1.2.8 → 1.2.9, build 49 → 50.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.9/Battery-Sensei.pkg"
-        sparkle:edSignature="0+AAC93pDq5KqHpgZSXl578e2koHbNSGFPy/vk8jN/OwP6AAS5uFliXVdvJhKFHhu59PE0toPgBlAu0bPhb7AQ=="
-        length="20638373"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.9/Battery-Sensei.pkg" sparkle:edSignature="0+AAC93pDq5KqHpgZSXl578e2koHbNSGFPy/vk8jN/OwP6AAS5uFliXVdvJhKFHhu59PE0toPgBlAu0bPhb7AQ==" length="20638373" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.2.10</title>
@@ -325,11 +272,7 @@
 <p>Manual checks via Settings → &quot;Check for updates now&quot; still work the same way. Users who disable automatic checks see no behavioural change.</p>
 <p>Marketing 1.2.9 → 1.2.10, build 50 → 51.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.10/Battery-Sensei.pkg"
-        sparkle:edSignature="2wnN1boM4EWcMZWQXA1/CfOv2bMyvTi/9PjRd7GVshAJGB586994OuKFVst1NxQw94nv+NMReD08u6GaUTueDg=="
-        length="20638414"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.10/Battery-Sensei.pkg" sparkle:edSignature="2wnN1boM4EWcMZWQXA1/CfOv2bMyvTi/9PjRd7GVshAJGB586994OuKFVst1NxQw94nv+NMReD08u6GaUTueDg==" length="20638414" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.2.11</title>
@@ -346,11 +289,7 @@
 <p>No behaviour changes. Same features, clearer words.</p>
 <p>Marketing 1.2.10 → 1.2.11, build 51 → 52.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.11/Battery-Sensei.pkg"
-        sparkle:edSignature="NIDBfWF8Vem+n1Go3Y26wisVpgZJH3tfFCUb9alYsB6JVknq7VyY/x+ptNqB0+eTX24m7EM3rp+y1lb5h/xJBQ=="
-        length="20638431"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.2.11/Battery-Sensei.pkg" sparkle:edSignature="NIDBfWF8Vem+n1Go3Y26wisVpgZJH3tfFCUb9alYsB6JVknq7VyY/x+ptNqB0+eTX24m7EM3rp+y1lb5h/xJBQ==" length="20638431" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.3.0</title>
@@ -371,11 +310,7 @@
 <p>Warnings and charging behave exactly as before. Same Sensei, clearer words.</p>
 <p>Marketing 1.2.11 → 1.3.0, build 52 → 53.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.3.0/Battery-Sensei.pkg"
-        sparkle:edSignature="1pUL/H2wWl1mNzO01Ua6BLYfKlS+aw4hvtJAO2Qgt70KJVa8RUAFdBughHY3LtNhzAX/ybPElK3a4AYP/nPMCg=="
-        length="20645259"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.3.0/Battery-Sensei.pkg" sparkle:edSignature="1pUL/H2wWl1mNzO01Ua6BLYfKlS+aw4hvtJAO2Qgt70KJVa8RUAFdBughHY3LtNhzAX/ybPElK3a4AYP/nPMCg==" length="20645259" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.4.0</title>
@@ -401,11 +336,7 @@
 <p>Warnings and charge-limit behavior are unchanged.</p>
 <p>Marketing 1.3.0 → 1.4.0, build 53 → 54.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.4.0/Battery-Sensei.pkg"
-        sparkle:edSignature="UbZ8B8uIF0nC5tmmuXBOtpFqdrRDlkmZfix+JWGZ7pgR4SXhpTqW7b2Gg0DHNU3kLuYs/NokV/HlWRVbIDrmDg=="
-        length="20763981"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.4.0/Battery-Sensei.pkg" sparkle:edSignature="UbZ8B8uIF0nC5tmmuXBOtpFqdrRDlkmZfix+JWGZ7pgR4SXhpTqW7b2Gg0DHNU3kLuYs/NokV/HlWRVbIDrmDg==" length="20763981" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.5.0</title>
@@ -429,11 +360,7 @@
 <p>Warnings and charge-limit behavior are unchanged.</p>
 <p>Marketing 1.4.0 → 1.5.0, build 54 → 55.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.5.0/Battery-Sensei.pkg"
-        sparkle:edSignature="MFyUfazU/mAJZwqtB9tF3MzbZC1S4mW/Czmm8b1q99ajK+bGKb498TjU6tDM6/bDadI2uFQvtyikfslKZ4eWDw=="
-        length="21162626"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.5.0/Battery-Sensei.pkg" sparkle:edSignature="MFyUfazU/mAJZwqtB9tF3MzbZC1S4mW/Czmm8b1q99ajK+bGKb498TjU6tDM6/bDadI2uFQvtyikfslKZ4eWDw==" length="21162626" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.5.1</title>
@@ -457,11 +384,7 @@
 </ul>
 <p>Marketing 1.5.0 → 1.5.1, build 55 → 56.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.5.1/Battery-Sensei.pkg"
-        sparkle:edSignature="74dZUH/hZXv6mFWJFaDIGBKqy78ch6/uHFO9KYViVsE/KID6iKCWubH1M2yT5Ti4VTr72LSKMAgaqWPlQbOiDg=="
-        length="21193918"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.5.1/Battery-Sensei.pkg" sparkle:edSignature="74dZUH/hZXv6mFWJFaDIGBKqy78ch6/uHFO9KYViVsE/KID6iKCWubH1M2yT5Ti4VTr72LSKMAgaqWPlQbOiDg==" length="21193918" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.5.2</title>
@@ -481,11 +404,7 @@
 </ul>
 <p>Marketing 1.5.1 → 1.5.2, build 56 → 57.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.5.2/Battery-Sensei.pkg"
-        sparkle:edSignature="sTL+xNyoEnUpLWcXlaCNl0bHd1nETk17Il3xOQgr3V+ja88z7a5TuD8gsgiV2KtTprmetaBEyhZPoh6A8wRiAg=="
-        length="21197195"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.5.2/Battery-Sensei.pkg" sparkle:edSignature="sTL+xNyoEnUpLWcXlaCNl0bHd1nETk17Il3xOQgr3V+ja88z7a5TuD8gsgiV2KtTprmetaBEyhZPoh6A8wRiAg==" length="21197195" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.5.3</title>
@@ -505,11 +424,7 @@
 </ul>
 <p>Marketing 1.5.2 → 1.5.3, build 57 → 58.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.5.3/Battery-Sensei.pkg"
-        sparkle:edSignature="bA0JzPzECzjhs+cRoqd2frZQbL9jgSpNkHykyxu6hs4duBQIInn3mscZYaZATbnthkzt32CrsNVJtNxp4X7NAw=="
-        length="21198321"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.5.3/Battery-Sensei.pkg" sparkle:edSignature="bA0JzPzECzjhs+cRoqd2frZQbL9jgSpNkHykyxu6hs4duBQIInn3mscZYaZATbnthkzt32CrsNVJtNxp4X7NAw==" length="21198321" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.5.4</title>
@@ -523,11 +438,7 @@
 <p>Small polish and refinements under the hood.</p>
 <p>Marketing 1.5.3 → 1.5.4, build 58 → 59.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.5.4/Battery-Sensei.pkg"
-        sparkle:edSignature="4O67jkjQBnA03Q6/O+3vfMgy6GQRmnCl6JF6mYPM0M7pf5HcG9AibMjw3KXsY6wtl6lN2ZjSAL5RCHHCZuhJAQ=="
-        length="21219950"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.5.4/Battery-Sensei.pkg" sparkle:edSignature="4O67jkjQBnA03Q6/O+3vfMgy6GQRmnCl6JF6mYPM0M7pf5HcG9AibMjw3KXsY6wtl6lN2ZjSAL5RCHHCZuhJAQ==" length="21219950" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.5.5</title>
@@ -553,11 +464,7 @@
 </ul>
 <p>Marketing 1.5.4 → 1.5.5, build 59 → 60.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.5.5/Battery-Sensei.pkg"
-        sparkle:edSignature="qLbJUJbVl+z3qVaQmN8NgVqk2+5QT2S9I5DK9wc80SPFIodmmSJykfn4ZMoMLINYi0ngizRmk+UGZJXwC/fDAw=="
-        length="21222341"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.5.5/Battery-Sensei.pkg" sparkle:edSignature="qLbJUJbVl+z3qVaQmN8NgVqk2+5QT2S9I5DK9wc80SPFIodmmSJykfn4ZMoMLINYi0ngizRmk+UGZJXwC/fDAw==" length="21222341" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.6.0</title>
@@ -581,11 +488,7 @@
 </ul>
 <p>Marketing 1.5.5 → 1.6.0, build 60 → 61.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.6.0/Battery-Sensei.pkg"
-        sparkle:edSignature="XHOrYmLHV5Ztd5Xc4jA1UfP/ZNYJXHGiBY75JS7HyItorynfzg5BIhLMmkW7x9C/UtfJsHwVK8jcJD+WNJxlAw=="
-        length="21261481"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.6.0/Battery-Sensei.pkg" sparkle:edSignature="XHOrYmLHV5Ztd5Xc4jA1UfP/ZNYJXHGiBY75JS7HyItorynfzg5BIhLMmkW7x9C/UtfJsHwVK8jcJD+WNJxlAw==" length="21261481" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.6.1</title>
@@ -608,11 +511,7 @@
 </ul>
 <p>Marketing 1.6.0 → 1.6.1, build 61 → 62.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.6.1/Battery-Sensei.pkg"
-        sparkle:edSignature="9IXCCl/MQkFO0DIh1GFRD42E1/B0zFOHvbNXL97IuAb6kyas13tgQBDDkBdxK6/RD7X3C1WsWJL7lMvGc/+YDw=="
-        length="21303049"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.6.1/Battery-Sensei.pkg" sparkle:edSignature="9IXCCl/MQkFO0DIh1GFRD42E1/B0zFOHvbNXL97IuAb6kyas13tgQBDDkBdxK6/RD7X3C1WsWJL7lMvGc/+YDw==" length="21303049" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.6.2</title>
@@ -632,11 +531,7 @@
 </ul>
 <p>Marketing 1.6.1 → 1.6.2, build 62 → 63.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.6.2/Battery-Sensei.pkg"
-        sparkle:edSignature="11CYBzXteHK/wm8uMlC/bIbjlYDrnNSg8Omiqj7BQRKwUtZEE0Wzm67FA5nleoq9tbmpDviBnC73yRnoY7/pDg=="
-        length="21304947"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.6.2/Battery-Sensei.pkg" sparkle:edSignature="11CYBzXteHK/wm8uMlC/bIbjlYDrnNSg8Omiqj7BQRKwUtZEE0Wzm67FA5nleoq9tbmpDviBnC73yRnoY7/pDg==" length="21304947" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.6.3</title>
@@ -656,11 +551,7 @@
 </ul>
 <p>Marketing 1.6.2 → 1.6.3, build 63 → 64.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.6.3/Battery-Sensei.pkg"
-        sparkle:edSignature="ZNMcdW/R1PW8TuqgINJTj/GnYwVdUKZd208oW0Pf5TdDMEuRE38F1VK+pP8xyxrwYjRT9XATlH+YvXTxKjZ0Ag=="
-        length="21306061"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.6.3/Battery-Sensei.pkg" sparkle:edSignature="ZNMcdW/R1PW8TuqgINJTj/GnYwVdUKZd208oW0Pf5TdDMEuRE38F1VK+pP8xyxrwYjRT9XATlH+YvXTxKjZ0Ag==" length="21306061" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.7.0</title>
@@ -694,11 +585,7 @@
 </ul>
 <p>Marketing 1.6.3 → 1.7.0, build 64 → 65.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.7.0/Battery-Sensei.pkg"
-        sparkle:edSignature="mYAaqM+qH6hAnT81LYaIqEaGoO5CWw8eoG03QM5JgSAx+enHTzR9KdeeeikeaIJ6BR3xzhs86fIOzX8EGX9SDA=="
-        length="21756186"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.7.0/Battery-Sensei.pkg" sparkle:edSignature="mYAaqM+qH6hAnT81LYaIqEaGoO5CWw8eoG03QM5JgSAx+enHTzR9KdeeeikeaIJ6BR3xzhs86fIOzX8EGX9SDA==" length="21756186" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.7.1</title>
@@ -720,11 +607,7 @@
 </ul>
 <p>Marketing 1.7.0 → 1.7.1, build 65 → 66.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.7.1/Battery-Sensei.pkg"
-        sparkle:edSignature="oW/gf/PzA1OwgVxHb3WiF8ngLbOccUW4jmdsfzzFql2eQjPLoyF0DbYnBzRONBbBCdew33HOXkqNoUJuhWXFAQ=="
-        length="21755753"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.7.1/Battery-Sensei.pkg" sparkle:edSignature="oW/gf/PzA1OwgVxHb3WiF8ngLbOccUW4jmdsfzzFql2eQjPLoyF0DbYnBzRONBbBCdew33HOXkqNoUJuhWXFAQ==" length="21755753" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.7.2</title>
@@ -743,11 +626,7 @@
 </ul>
 <p>Marketing 1.7.1 → 1.7.2, build 66 → 67.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.7.2/Battery-Sensei.pkg"
-        sparkle:edSignature="rPiE9jdDn+aXw36SxFzhM/FEPeW/WXE2Ohu8nE3lsZYWVXBFO5NJmedjdVw0HJYxQNdmKlRObrAG4qBJducIBA=="
-        length="21757308"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.7.2/Battery-Sensei.pkg" sparkle:edSignature="rPiE9jdDn+aXw36SxFzhM/FEPeW/WXE2Ohu8nE3lsZYWVXBFO5NJmedjdVw0HJYxQNdmKlRObrAG4qBJducIBA==" length="21757308" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.7.3</title>
@@ -765,11 +644,7 @@
 </ul>
 <p>Marketing 1.7.2 → 1.7.3, build 67 → 68.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.7.3/Battery-Sensei.pkg"
-        sparkle:edSignature="Ai+JfLIChIf3AhP/ljcH2qPuBtYubJ+swv3JvORA4aRHVziDUmk+eqp0aLpj9Er0wM5RQjfpIGR+Mee++KhxCQ=="
-        length="22271194"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.7.3/Battery-Sensei.pkg" sparkle:edSignature="Ai+JfLIChIf3AhP/ljcH2qPuBtYubJ+swv3JvORA4aRHVziDUmk+eqp0aLpj9Er0wM5RQjfpIGR+Mee++KhxCQ==" length="22271194" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.7.4</title>
@@ -786,11 +661,7 @@
 </ul>
 <p>Marketing 1.7.3 → 1.7.4, build 68 → 69.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.7.4/Battery-Sensei.pkg"
-        sparkle:edSignature="oHTiFAK/K30taNPUIlxTWv8mKuFHxjSWom0Ajoez6Gqnvi21GICLxsWldaoT9621FEyT+o7qUBIomKewQIH+Aw=="
-        length="22271647"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.7.4/Battery-Sensei.pkg" sparkle:edSignature="oHTiFAK/K30taNPUIlxTWv8mKuFHxjSWom0Ajoez6Gqnvi21GICLxsWldaoT9621FEyT+o7qUBIomKewQIH+Aw==" length="22271647" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.8.0</title>
@@ -830,11 +701,7 @@
 </ul>
 <p>Marketing 1.7.4 → 1.8.0, build 69 → 70.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.8.0/Battery-Sensei.pkg"
-        sparkle:edSignature="EVvHIYHm+M0EiQlTreHysibeFnhIz8O9A48aUEYJY+MyWluGqYBuidxuoYlDcju1NZUf0gY4MDB4diHip0KQBQ=="
-        length="22827887"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.8.0/Battery-Sensei.pkg" sparkle:edSignature="EVvHIYHm+M0EiQlTreHysibeFnhIz8O9A48aUEYJY+MyWluGqYBuidxuoYlDcju1NZUf0gY4MDB4diHip0KQBQ==" length="22827887" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.8.1</title>
@@ -853,11 +720,7 @@
 </ul>
 <p>Marketing 1.8.0 → 1.8.1, build 70 → 71.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.8.1/Battery-Sensei.pkg"
-        sparkle:edSignature="pxJ+eeokSo1x+/EVc8zgNenQpj1vO7VxSxCesq7kgf9MMWfU2A8SHudbqpgwfgH4+ffnAtiLl5uR9rSRAtSNBw=="
-        length="22791527"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.8.1/Battery-Sensei.pkg" sparkle:edSignature="pxJ+eeokSo1x+/EVc8zgNenQpj1vO7VxSxCesq7kgf9MMWfU2A8SHudbqpgwfgH4+ffnAtiLl5uR9rSRAtSNBw==" length="22791527" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.8.2</title>
@@ -876,11 +739,7 @@
 </ul>
 <p>Marketing 1.8.1 → 1.8.2, build 71 → 72.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.8.2/Battery-Sensei.pkg"
-        sparkle:edSignature="FrtF9zUqCOvoAxKxmdEszwaZGuT2WxnWz8YiDQ6Bh3Up+uEL4cZrI4Alf5d57kTYdEUZ47yVOxmZCsMz50ADAA=="
-        length="22797377"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.8.2/Battery-Sensei.pkg" sparkle:edSignature="FrtF9zUqCOvoAxKxmdEszwaZGuT2WxnWz8YiDQ6Bh3Up+uEL4cZrI4Alf5d57kTYdEUZ47yVOxmZCsMz50ADAA==" length="22797377" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.8.3</title>
@@ -908,11 +767,7 @@
 </ul>
 <p>Marketing 1.8.2 → 1.8.3, build 72 → 73.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.8.3/Battery-Sensei.pkg"
-        sparkle:edSignature="inU1Bkh//mSBXrVTqOlnHnGsvuxGqKx5ar9w6g1ASNSLbtvrSq22L1XFF58/MGdDX/IGNWL4qCeHOnat0U2CDw=="
-        length="22808887"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.8.3/Battery-Sensei.pkg" sparkle:edSignature="inU1Bkh//mSBXrVTqOlnHnGsvuxGqKx5ar9w6g1ASNSLbtvrSq22L1XFF58/MGdDX/IGNWL4qCeHOnat0U2CDw==" length="22808887" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.8.4</title>
@@ -936,11 +791,7 @@
 </ul>
 <p>Marketing 1.8.3 → 1.8.4, build 73 → 74.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.8.4/Battery-Sensei.pkg"
-        sparkle:edSignature="Tcopr8yyvG/Uzpo+D8s9lapsQc0R0JAACLEc/6WHF6dLqPVmDExHwv2hjAyxMvyad6YAujMcVrKNzQXD4PVnBg=="
-        length="22916368"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.8.4/Battery-Sensei.pkg" sparkle:edSignature="Tcopr8yyvG/Uzpo+D8s9lapsQc0R0JAACLEc/6WHF6dLqPVmDExHwv2hjAyxMvyad6YAujMcVrKNzQXD4PVnBg==" length="22916368" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.8.5</title>
@@ -970,11 +821,7 @@
 </ul>
 <p>Marketing 1.8.4 → 1.8.5, build 74 → 75.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.8.5/Battery-Sensei.pkg"
-        sparkle:edSignature="zz12/9m6cVbGbtK9eGT7ImK063vB+iaLsTFj3ozB0rqk1q9knhl4fuVSfPDrpm/MC/e2hQmOTzi9xlJwXZq4AQ=="
-        length="22910236"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.8.5/Battery-Sensei.pkg" sparkle:edSignature="zz12/9m6cVbGbtK9eGT7ImK063vB+iaLsTFj3ozB0rqk1q9knhl4fuVSfPDrpm/MC/e2hQmOTzi9xlJwXZq4AQ==" length="22910236" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.8.6</title>
@@ -997,11 +844,7 @@
 </ul>
 <p>Marketing 1.8.5 → 1.8.6, build 75 → 76.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.8.6/Battery-Sensei.pkg"
-        sparkle:edSignature="GfnuuqIBJ/gCFPz3Szb5cuuXs28q2mBcQ4ol/j53TFliSjNQ3ZH1nIxFeOQwbV+ST+0WHQDDm8cUZggOnNZZAQ=="
-        length="22932811"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.8.6/Battery-Sensei.pkg" sparkle:edSignature="GfnuuqIBJ/gCFPz3Szb5cuuXs28q2mBcQ4ol/j53TFliSjNQ3ZH1nIxFeOQwbV+ST+0WHQDDm8cUZggOnNZZAQ==" length="22932811" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.9.0</title>
@@ -1021,11 +864,7 @@
 </ul>
 <p>Marketing 1.8.6 → 1.9.0, build 76 → 77.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.9.0/Battery-Sensei.pkg"
-        sparkle:edSignature="SG0pV7MdtL02SH1CMm2+bIEfnIuq+cVH1F+I/UmgBkjj6GjhW+sTtLIR3pEJSWTBnPcvM9eQqDBBlLsnfTMeBw=="
-        length="22935918"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.9.0/Battery-Sensei.pkg" sparkle:edSignature="SG0pV7MdtL02SH1CMm2+bIEfnIuq+cVH1F+I/UmgBkjj6GjhW+sTtLIR3pEJSWTBnPcvM9eQqDBBlLsnfTMeBw==" length="22935918" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.9.1</title>
@@ -1056,11 +895,7 @@
 </ul>
 <p>Marketing 1.9.0 → 1.9.1, build 77 → 78.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.9.1/Battery-Sensei.pkg"
-        sparkle:edSignature="CB7yGrboGo8k9ac1X8UmwXMbBvWMICUIO177zyv5sDhFXN4Ra4Fv82bnnDL86V9auxi7/xkUeD2EpGZrVQUgAw=="
-        length="23025955"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.9.1/Battery-Sensei.pkg" sparkle:edSignature="CB7yGrboGo8k9ac1X8UmwXMbBvWMICUIO177zyv5sDhFXN4Ra4Fv82bnnDL86V9auxi7/xkUeD2EpGZrVQUgAw==" length="23025955" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.10.0</title>
@@ -1095,11 +930,7 @@
 </ul>
 <p>Marketing 1.9.1 → 1.10.0, build 78 → 79.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.10.0/Battery-Sensei.pkg"
-        sparkle:edSignature="jJ8p7KvmDbtpAXrZNNnZSRKiuO61G9F6l9wJzYoRlLPu3ZgeWizHIni8gykzDX2LZrqu9YPtrCMLRB2oXZDUCw=="
-        length="25537194"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.10.0/Battery-Sensei.pkg" sparkle:edSignature="jJ8p7KvmDbtpAXrZNNnZSRKiuO61G9F6l9wJzYoRlLPu3ZgeWizHIni8gykzDX2LZrqu9YPtrCMLRB2oXZDUCw==" length="25537194" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.10.1</title>
@@ -1130,11 +961,7 @@
 </ul>
 <p>Marketing 1.10.0 → 1.10.1, build 79 → 80.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.10.1/Battery-Sensei.pkg"
-        sparkle:edSignature="O7UpI/WwzYPPGwu5Y9Qs37mVW4dx03Ig7fSjg3apPsqnQVnOLPL+Bg5ne2Fq2tdg/i89ATQpRm5odzTadbSsCA=="
-        length="25587319"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.10.1/Battery-Sensei.pkg" sparkle:edSignature="O7UpI/WwzYPPGwu5Y9Qs37mVW4dx03Ig7fSjg3apPsqnQVnOLPL+Bg5ne2Fq2tdg/i89ATQpRm5odzTadbSsCA==" length="25587319" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.10.2</title>
@@ -1172,11 +999,7 @@
 </ul>
 <p>Marketing 1.10.1 → 1.10.2, build 80 → 82.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.10.2/Battery-Sensei.pkg"
-        sparkle:edSignature="2TJAo03xQgHyVCwxWc1cqidVR645mC3xSoorl23t4x/IK/SO+pQZpQIW3A6yQPBpPXMw/qmxvubGfafoNKhEDA=="
-        length="25881159"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.10.2/Battery-Sensei.pkg" sparkle:edSignature="2TJAo03xQgHyVCwxWc1cqidVR645mC3xSoorl23t4x/IK/SO+pQZpQIW3A6yQPBpPXMw/qmxvubGfafoNKhEDA==" length="25881159" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.10.3</title>
@@ -1202,11 +1025,7 @@
 </ul>
 <p>Marketing 1.10.2 → 1.10.3, build 82 → 83.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.10.3/Battery-Sensei.pkg"
-        sparkle:edSignature="kB7W8MDXydydO788cKGvWK2yWqmIOoNw6bANOQNYmRexO0t05ukHbxndfv1HMUeA0faupPCv3itr7INarBTEAw=="
-        length="25891691"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.10.3/Battery-Sensei.pkg" sparkle:edSignature="kB7W8MDXydydO788cKGvWK2yWqmIOoNw6bANOQNYmRexO0t05ukHbxndfv1HMUeA0faupPCv3itr7INarBTEAw==" length="25891691" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.10.4</title>
@@ -1227,11 +1046,7 @@
 </ul>
 <p>Marketing 1.10.3 → 1.10.4, build 83 → 84.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.10.4/Battery-Sensei.pkg"
-        sparkle:edSignature="3Kgd5WVDQC7XZ0DaSjBDpQnED/5ecVokFM1XVUn/e/99ZeJQrpW4YMMC+ikxrQ6pgrk3w3/zkcWK6wSjzvj1CA=="
-        length="25908380"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.10.4/Battery-Sensei.pkg" sparkle:edSignature="3Kgd5WVDQC7XZ0DaSjBDpQnED/5ecVokFM1XVUn/e/99ZeJQrpW4YMMC+ikxrQ6pgrk3w3/zkcWK6wSjzvj1CA==" length="25908380" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.11.0</title>
@@ -1268,11 +1083,7 @@
 </ul>
 <p>Marketing 1.10.4 → 1.11.0, build 84 → 85.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.11.0/Battery-Sensei.pkg"
-        sparkle:edSignature="lgTTuWyWuTqGqI9iqrTOmEVjV/yccii8Ctu+GYq1nTX2kiWX0ed1Kr9qQMJEgg+VeEcR6BRuC4ol6WJp4dyzBA=="
-        length="26003793"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.11.0/Battery-Sensei.pkg" sparkle:edSignature="lgTTuWyWuTqGqI9iqrTOmEVjV/yccii8Ctu+GYq1nTX2kiWX0ed1Kr9qQMJEgg+VeEcR6BRuC4ol6WJp4dyzBA==" length="26003793" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.12.0</title>
@@ -1333,11 +1144,7 @@
 <li>German, Spanish, French, and Japanese pick up wording that had only ever changed in English.</li>
 </ul>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.12.0/Battery-Sensei.pkg"
-        sparkle:edSignature="A+oNjDmMfvKprRCELAkeiaYZeDpHimXYF816IPiWI/eqQMfRCLnAKIumb22ItyBzjpaxLx0uv1c0JVw+8nFkAg=="
-        length="26537266"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.12.0/Battery-Sensei.pkg" sparkle:edSignature="A+oNjDmMfvKprRCELAkeiaYZeDpHimXYF816IPiWI/eqQMfRCLnAKIumb22ItyBzjpaxLx0uv1c0JVw+8nFkAg==" length="26537266" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.12.1</title>
@@ -1361,11 +1168,7 @@
 <li><strong>Roadmap rows</strong> are tappable across their whole width. Only the text column responded before, so clicking the status pill or the space beside the title did nothing, and nothing indicated a row would open at all. There is now a chevron that turns.</li>
 </ul>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.12.1/Battery-Sensei.pkg"
-        sparkle:edSignature="ZBjV3sDoWYxf/NxFu4cl5WdNBWdDw4/YlmlvhXpFbddm9+HFfbhbeXrfAWnbdZADwh8bqw+vBE7kvLqwoThbDg=="
-        length="26543966"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.12.1/Battery-Sensei.pkg" sparkle:edSignature="ZBjV3sDoWYxf/NxFu4cl5WdNBWdDw4/YlmlvhXpFbddm9+HFfbhbeXrfAWnbdZADwh8bqw+vBE7kvLqwoThbDg==" length="26543966" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.12.2</title>
@@ -1397,11 +1200,7 @@
 </ul>
 <p>Marketing 1.12.1 → 1.12.2, build 87 → 88.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.12.2/Battery-Sensei.pkg"
-        sparkle:edSignature="Qqqpg9TwDwsESBHERbi8H6ahNpuN/Oqps0Z+DmTzXd3EOQTFcLloBbPFcrEJq6C5bZ5IZzSjPejLm2F2n6B0CA=="
-        length="26743430"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.12.2/Battery-Sensei.pkg" sparkle:edSignature="Qqqpg9TwDwsESBHERbi8H6ahNpuN/Oqps0Z+DmTzXd3EOQTFcLloBbPFcrEJq6C5bZ5IZzSjPejLm2F2n6B0CA==" length="26743430" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.12.3</title>
@@ -1427,11 +1226,7 @@
 </ul>
 <p>Marketing 1.12.2 → 1.12.3, build 88 → 89.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.12.3/Battery-Sensei.pkg"
-        sparkle:edSignature="dvJym4ZO6s0gifOwBvnUFvutanu3ltlKkxjwsagOqmifkOeYmy23GBmTl9kLGMZyJBOvDxFnGxdiaLwphsYPBg=="
-        length="26764764"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.12.3/Battery-Sensei.pkg" sparkle:edSignature="dvJym4ZO6s0gifOwBvnUFvutanu3ltlKkxjwsagOqmifkOeYmy23GBmTl9kLGMZyJBOvDxFnGxdiaLwphsYPBg==" length="26764764" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.12.4</title>
@@ -1451,11 +1246,7 @@
 </ul>
 <p>Marketing 1.12.3 → 1.12.4, build 89 → 90.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.12.4/Battery-Sensei.pkg"
-        sparkle:edSignature="hPHXlyq3D513ylgif4V2egjISGqRaKt684jcCz+WNIF1woNcH2ZAbMXb6Isxf38uT3YzxFqv6eOQTEbQAZHrDQ=="
-        length="26775100"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.12.4/Battery-Sensei.pkg" sparkle:edSignature="hPHXlyq3D513ylgif4V2egjISGqRaKt684jcCz+WNIF1woNcH2ZAbMXb6Isxf38uT3YzxFqv6eOQTEbQAZHrDQ==" length="26775100" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.12.5</title>
@@ -1494,11 +1285,7 @@
 </ul>
 <p>Marketing 1.12.4 → 1.12.5, build 90 → 91.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.12.5/Battery-Sensei.pkg"
-        sparkle:edSignature="sVAQZC77JIfn2lEJjljwIdMso3wBU1Z0SneqnslPTV51E7jUjG1UvbA/GFvgUCyzS133ixc04cHUWLKFwLJHDg=="
-        length="26861409"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.12.5/Battery-Sensei.pkg" sparkle:edSignature="sVAQZC77JIfn2lEJjljwIdMso3wBU1Z0SneqnslPTV51E7jUjG1UvbA/GFvgUCyzS133ixc04cHUWLKFwLJHDg==" length="26861409" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.12.6</title>
@@ -1525,11 +1312,7 @@
 </ul>
 <p>Marketing 1.12.5 → 1.12.6, build 91 → 92.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.12.6/Battery-Sensei.pkg"
-        sparkle:edSignature="Ra/tknHHgD9rVbJrwSDiargwg6OA31u/egr4b5sh2N5z0bqYmRUpAnUcrXHtOdLAmCYzgqit+JBHnACrWFq8BA=="
-        length="26932563"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.12.6/Battery-Sensei.pkg" sparkle:edSignature="Ra/tknHHgD9rVbJrwSDiargwg6OA31u/egr4b5sh2N5z0bqYmRUpAnUcrXHtOdLAmCYzgqit+JBHnACrWFq8BA==" length="26932563" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.12.7</title>
@@ -1563,11 +1346,7 @@
 </ul>
 <p>Marketing 1.12.6 → 1.12.7, build 92 → 93.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.12.7/Battery-Sensei.pkg"
-        sparkle:edSignature="8dmN2LqlR/TT42tErJ7alfrkaFUEEOCE3hPhSiCZZ1kxfDBl+1EFWcd3Hyxb4hHqYMpgKSc8SNMRyUZi4qf9CA=="
-        length="27035977"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.12.7/Battery-Sensei.pkg" sparkle:edSignature="8dmN2LqlR/TT42tErJ7alfrkaFUEEOCE3hPhSiCZZ1kxfDBl+1EFWcd3Hyxb4hHqYMpgKSc8SNMRyUZi4qf9CA==" length="27035977" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.12.8</title>
@@ -1585,11 +1364,7 @@
 </ul>
 <p>Marketing 1.12.7 → 1.12.8, build 93 → 94.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.12.8/Battery-Sensei.pkg"
-        sparkle:edSignature="APTZyjnrK090k8HGgvpsIL8Sz61tWRF4kM1BpZJRBQFFlvEVrzg8Ag9p84G0uTLD7P/OR2dgLESv05mnDAFaAw=="
-        length="27036101"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.12.8/Battery-Sensei.pkg" sparkle:edSignature="APTZyjnrK090k8HGgvpsIL8Sz61tWRF4kM1BpZJRBQFFlvEVrzg8Ag9p84G0uTLD7P/OR2dgLESv05mnDAFaAw==" length="27036101" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.13.0</title>
@@ -1611,11 +1386,7 @@
 <p>On by default, with its own optional chime, next to the slow-charge notice in Warnings.</p>
 <p>Marketing 1.12.8 → 1.13.0, build 94 → 95.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.13.0/Battery-Sensei.pkg"
-        sparkle:edSignature="pO2ZzY567W0aXNPo755sWBf0Cnp9JSEO2ohavhe/4dGEVsF9Hqwto7GLCfBe0lVZzCLAQBDCHA4inf8eLhHrBw=="
-        length="27091829"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.13.0/Battery-Sensei.pkg" sparkle:edSignature="pO2ZzY567W0aXNPo755sWBf0Cnp9JSEO2ohavhe/4dGEVsF9Hqwto7GLCfBe0lVZzCLAQBDCHA4inf8eLhHrBw==" length="27091829" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.14.0</title>
@@ -1645,11 +1416,7 @@
 </ul>
 <p>Marketing 1.13.0 → 1.14.0, build 95 → 96.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.14.0/Battery-Sensei.pkg"
-        sparkle:edSignature="ZeWZ21AzdgjYDAnd0LCr5qNKoZkx0Dp4vSf9O11NTJ3a0lvgkmPlNMCiYQPTZpjLwNc5KsOFqooICI0ZMT7EBA=="
-        length="27108918"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.14.0/Battery-Sensei.pkg" sparkle:edSignature="ZeWZ21AzdgjYDAnd0LCr5qNKoZkx0Dp4vSf9O11NTJ3a0lvgkmPlNMCiYQPTZpjLwNc5KsOFqooICI0ZMT7EBA==" length="27108918" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.14.1</title>
@@ -1671,11 +1438,7 @@
 <p>The motion is deliberately cheap. It runs well below the display&#x27;s refresh rate and stops completely when the window is not focused, or when Reduce Motion is on.</p>
 <p>Marketing 1.14.0 → 1.14.1, build 96 → 97.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.14.1/Battery-Sensei.pkg"
-        sparkle:edSignature="wKHgEFRBNuS5MUGY4jyO/JYPj/OJl+rkfItfM9IzqZwN79X8CvM8MiNNa+nYpUymj8327538Ne/u82ahgDeOCQ=="
-        length="27119554"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.14.1/Battery-Sensei.pkg" sparkle:edSignature="wKHgEFRBNuS5MUGY4jyO/JYPj/OJl+rkfItfM9IzqZwN79X8CvM8MiNNa+nYpUymj8327538Ne/u82ahgDeOCQ==" length="27119554" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.14.2</title>
@@ -1694,11 +1457,7 @@
 </ul>
 <p>Marketing 1.14.1 → 1.14.2, build 97 → 98.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.14.2/Battery-Sensei.pkg"
-        sparkle:edSignature="dP9OvDAeXk8vN2SHJPxUSt82LTcFHm8jOT0qDFOnlKVjz4eBCTtjQrZ4TraCdamxmp27NqHeqeBraXqb9awoDA=="
-        length="26992248"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.14.2/Battery-Sensei.pkg" sparkle:edSignature="dP9OvDAeXk8vN2SHJPxUSt82LTcFHm8jOT0qDFOnlKVjz4eBCTtjQrZ4TraCdamxmp27NqHeqeBraXqb9awoDA==" length="26992248" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.14.3</title>
@@ -1721,11 +1480,7 @@
 </ul>
 <p>Marketing 1.14.2 → 1.14.3, build 98 → 99.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.14.3/Battery-Sensei.pkg"
-        sparkle:edSignature="QvR+GTA/fayl1cKPRVVdOL1/Y1Esq2SZBiDMZQOJ/yc8C8iKuleRrUkkozXTQP4lIxAyleoi5ZNQH3/CSCPYDg=="
-        length="27009396"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.14.3/Battery-Sensei.pkg" sparkle:edSignature="QvR+GTA/fayl1cKPRVVdOL1/Y1Esq2SZBiDMZQOJ/yc8C8iKuleRrUkkozXTQP4lIxAyleoi5ZNQH3/CSCPYDg==" length="27009396" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.14.4</title>
@@ -1744,11 +1499,7 @@
 </ul>
 <p>Marketing 1.14.3 → 1.14.4, build 99 → 100.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.14.4/Battery-Sensei.pkg"
-        sparkle:edSignature="YejgguGkp6SwU6fqpqIxUu5Fot4fjYlyyHJXPhRQqkuIGoV/SmtXgmr5K4n4RlqYhEdpff2AxHZOlDSb0O2ODQ=="
-        length="27009329"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.14.4/Battery-Sensei.pkg" sparkle:edSignature="YejgguGkp6SwU6fqpqIxUu5Fot4fjYlyyHJXPhRQqkuIGoV/SmtXgmr5K4n4RlqYhEdpff2AxHZOlDSb0O2ODQ==" length="27009329" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.14.5</title>
@@ -1768,11 +1519,7 @@
 </ul>
 <p>Marketing 1.14.4 → 1.14.5, build 100 → 101.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.14.5/Battery-Sensei.pkg"
-        sparkle:edSignature="jej6WR6WRz6oAGan+iKL+UfR72qpAaRr5RqCIdhT4dsNr/BkpjGk19B7mLRKq8DkV8eyS4p3Nym4DXa/1eUvCQ=="
-        length="27010385"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.14.5/Battery-Sensei.pkg" sparkle:edSignature="jej6WR6WRz6oAGan+iKL+UfR72qpAaRr5RqCIdhT4dsNr/BkpjGk19B7mLRKq8DkV8eyS4p3Nym4DXa/1eUvCQ==" length="27010385" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.14.6</title>
@@ -1791,11 +1538,7 @@
 </ul>
 <p>Marketing 1.14.5 → 1.14.6, build 101 → 102.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.14.6/Battery-Sensei.pkg"
-        sparkle:edSignature="jA9JShcU0E/DuA3/EqEZvoBKunrB2mtMOW9BDkjqH25Di1somHeQf458UPcPWnCx61yk9CXEQXtXg7z9DzXbAA=="
-        length="27013424"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.14.6/Battery-Sensei.pkg" sparkle:edSignature="jA9JShcU0E/DuA3/EqEZvoBKunrB2mtMOW9BDkjqH25Di1somHeQf458UPcPWnCx61yk9CXEQXtXg7z9DzXbAA==" length="27013424" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.15.0</title>
@@ -1819,11 +1562,7 @@
 </ul>
 <p>Marketing 1.14.6 → 1.15.0, build 102 → 103.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.15.0/Battery-Sensei.pkg"
-        sparkle:edSignature="2fMYUZJZMuntwxmSA0K4ecBHpnsPxC1rJoSfy0GSV8a7Vu6F/7U+wW1GF2GJHRS597yTBLWB6NOMx3k69e/QAw=="
-        length="27050781"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.15.0/Battery-Sensei.pkg" sparkle:edSignature="2fMYUZJZMuntwxmSA0K4ecBHpnsPxC1rJoSfy0GSV8a7Vu6F/7U+wW1GF2GJHRS597yTBLWB6NOMx3k69e/QAw==" length="27050781" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.15.1</title>
@@ -1842,11 +1581,7 @@
 </ul>
 <p>Marketing 1.15.0 → 1.15.1, build 103 → 104.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.15.1/Battery-Sensei.pkg"
-        sparkle:edSignature="1X/Mx798MsIiFpG2yShV+ECNUoJ8aG0XgRXXJQ4mTuWlvVtd70rrKPZsQxKxx3JosBA638eZJmPDHKrvDZeLCQ=="
-        length="27042624"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.15.1/Battery-Sensei.pkg" sparkle:edSignature="1X/Mx798MsIiFpG2yShV+ECNUoJ8aG0XgRXXJQ4mTuWlvVtd70rrKPZsQxKxx3JosBA638eZJmPDHKrvDZeLCQ==" length="27042624" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.16.0</title>
@@ -1873,11 +1608,7 @@
 </ul>
 <p>Marketing 1.15.1 → 1.16.0, build 104 → 105.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.16.0/Battery-Sensei.pkg"
-        sparkle:edSignature="Pwnuxe/zOKNXUusHKTD2yk0GBZMBAfGkyiEUSXt3AJFZbB+5fI8Wm+/2/4MfCOUEfnMbu9NRHITaPTbd9KShAg=="
-        length="27073671"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.16.0/Battery-Sensei.pkg" sparkle:edSignature="Pwnuxe/zOKNXUusHKTD2yk0GBZMBAfGkyiEUSXt3AJFZbB+5fI8Wm+/2/4MfCOUEfnMbu9NRHITaPTbd9KShAg==" length="27073671" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.17.0</title>
@@ -1897,11 +1628,7 @@
 </ul>
 <p>Marketing 1.16.0 → 1.17.0, build 105 → 106.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.17.0/Battery-Sensei.pkg"
-        sparkle:edSignature="hRM3oUjaiZ1RDv0lFoyUzIsgGcOqjm4+y9ZOaqxPbZTABubjMx24xcVoS5YTBCd3f4WE4XeFBjKlXGLlHcAxDg=="
-        length="27086934"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.17.0/Battery-Sensei.pkg" sparkle:edSignature="hRM3oUjaiZ1RDv0lFoyUzIsgGcOqjm4+y9ZOaqxPbZTABubjMx24xcVoS5YTBCd3f4WE4XeFBjKlXGLlHcAxDg==" length="27086934" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.17.1</title>
@@ -1924,11 +1651,7 @@
 </ul>
 <p>Marketing 1.17.0 → 1.17.1, build 106 → 107.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.17.1/Battery-Sensei.pkg"
-        sparkle:edSignature="wIIun7DWGUxlJD6Z+u8iMeBEgwn3AqqD5hrq4BFY8iFndHfUEJOv1ehSZnIhp1PGoUI59JC+CTA0vVA0d37xAw=="
-        length="27096218"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.17.1/Battery-Sensei.pkg" sparkle:edSignature="wIIun7DWGUxlJD6Z+u8iMeBEgwn3AqqD5hrq4BFY8iFndHfUEJOv1ehSZnIhp1PGoUI59JC+CTA0vVA0d37xAw==" length="27096218" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.17.2</title>
@@ -1949,11 +1672,7 @@
 </ul>
 <p>Marketing 1.17.1 → 1.17.2, build 107 → 108.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.17.2/Battery-Sensei.pkg"
-        sparkle:edSignature="hijHugOrLu1xOA4Zg/JCUyPeR5yq52uTHYP2wf+Me56+f6h0IDnEQuEf4hG8iUdLFZFA85HB+zM/ZfrsNj0dBg=="
-        length="27099005"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.17.2/Battery-Sensei.pkg" sparkle:edSignature="hijHugOrLu1xOA4Zg/JCUyPeR5yq52uTHYP2wf+Me56+f6h0IDnEQuEf4hG8iUdLFZFA85HB+zM/ZfrsNj0dBg==" length="27099005" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.17.3</title>
@@ -1970,11 +1689,7 @@
 </ul>
 <p>Marketing 1.17.2 → 1.17.3, build 108 → 109.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.17.3/Battery-Sensei.pkg"
-        sparkle:edSignature="yAx8d9LfisZzdlS4h58+lRtvt0OcFTBcAy1yhhmoE3g+0Lx0oQtHGSgEgpzEjrzPktLL7cMwL0frCxLSMWpbCQ=="
-        length="27096566"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.17.3/Battery-Sensei.pkg" sparkle:edSignature="yAx8d9LfisZzdlS4h58+lRtvt0OcFTBcAy1yhhmoE3g+0Lx0oQtHGSgEgpzEjrzPktLL7cMwL0frCxLSMWpbCQ==" length="27096566" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.17.4</title>
@@ -1994,11 +1709,7 @@
 </ul>
 <p>Marketing 1.17.3 → 1.17.4, build 109 → 110.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.17.4/Battery-Sensei.pkg"
-        sparkle:edSignature="D3QHf8gSs6OY8VdQLKtL3U+0VscVey+WvGMaFJ8oFI05zRXYcDoQMFQVQoN0BtU5yBmcl3W/49Q87vi6ZsS4CA=="
-        length="27103878"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.17.4/Battery-Sensei.pkg" sparkle:edSignature="D3QHf8gSs6OY8VdQLKtL3U+0VscVey+WvGMaFJ8oFI05zRXYcDoQMFQVQoN0BtU5yBmcl3W/49Q87vi6ZsS4CA==" length="27103878" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.18.0</title>
@@ -2024,11 +1735,7 @@
 </ul>
 <p>Marketing 1.17.4 → 1.18.0, build 110 → 111.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.18.0/Battery-Sensei.pkg"
-        sparkle:edSignature="8hP4m3P7HbPK6/N8nNX7xPDPEP1pi4FdQXUykqf93+VZi3GmmxWLecjhF7iI1xw5ITYhwqFynXikqTNaxhmGBA=="
-        length="27298752"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.18.0/Battery-Sensei.pkg" sparkle:edSignature="8hP4m3P7HbPK6/N8nNX7xPDPEP1pi4FdQXUykqf93+VZi3GmmxWLecjhF7iI1xw5ITYhwqFynXikqTNaxhmGBA==" length="27298752" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.19.0</title>
@@ -2054,11 +1761,7 @@
 <p>With Reduce Motion on, all of this motion is off.</p>
 <p>Marketing 1.18.0 → 1.19.0, build 111 → 112.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.19.0/Battery-Sensei.pkg"
-        sparkle:edSignature="5OaM8cvi61SpMIDE1cQfPxMpPJmgD22INWV+rnkDqgH59LzX5M4p0B7a/yAgv5Q3OBHUgHeCavLor0hfzuOkAw=="
-        length="27344662"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.19.0/Battery-Sensei.pkg" sparkle:edSignature="5OaM8cvi61SpMIDE1cQfPxMpPJmgD22INWV+rnkDqgH59LzX5M4p0B7a/yAgv5Q3OBHUgHeCavLor0hfzuOkAw==" length="27344662" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.20.0</title>
@@ -2092,11 +1795,7 @@
 <p>With Reduce Motion on, all of this motion is off.</p>
 <p>Marketing 1.19.0 → 1.20.0, build 112 → 113.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.20.0/Battery-Sensei.pkg"
-        sparkle:edSignature="SRtpXlDoAy37pSzMGOWkbhxIUFaS7/ToKtqkllXnjWiJtCvkHFhH8ObShbOb1qRK9pkyUCPtaKcYO5bnwGnYAA=="
-        length="27354984"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.20.0/Battery-Sensei.pkg" sparkle:edSignature="SRtpXlDoAy37pSzMGOWkbhxIUFaS7/ToKtqkllXnjWiJtCvkHFhH8ObShbOb1qRK9pkyUCPtaKcYO5bnwGnYAA==" length="27354984" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.21.0</title>
@@ -2127,11 +1826,7 @@
 </ul>
 <p>Marketing 1.20.0 → 1.21.0, build 113 → 114.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.21.0/Battery-Sensei.pkg"
-        sparkle:edSignature="8dzhwpF22ZaHhD+9lI8HIg92ej+kxWbVWdyzo/cgX7BGdFi5cBPSOGI2UEA0PdnhasVU/Hs30jovJu9AzI/nBg=="
-        length="27359060"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.21.0/Battery-Sensei.pkg" sparkle:edSignature="8dzhwpF22ZaHhD+9lI8HIg92ej+kxWbVWdyzo/cgX7BGdFi5cBPSOGI2UEA0PdnhasVU/Hs30jovJu9AzI/nBg==" length="27359060" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.21.1</title>
@@ -2149,11 +1844,7 @@
 </ul>
 <p>Marketing 1.21.0 → 1.21.1, build 114 → 115.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.21.1/Battery-Sensei.pkg"
-        sparkle:edSignature="KSJzTFvDLIR8cTNbfZ0rJrofWwcKQyBRbds8qx+UaUPc6o8m6J6s8D0fKP6LtEs73C4UbK1NnH3PZemCnHqDAw=="
-        length="27356450"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.21.1/Battery-Sensei.pkg" sparkle:edSignature="KSJzTFvDLIR8cTNbfZ0rJrofWwcKQyBRbds8qx+UaUPc6o8m6J6s8D0fKP6LtEs73C4UbK1NnH3PZemCnHqDAw==" length="27356450" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.22.0</title>
@@ -2171,11 +1862,7 @@
 </ul>
 <p>Marketing 1.21.1 → 1.22.0, build 115 → 116.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.22.0/Battery-Sensei.pkg"
-        sparkle:edSignature="nKDb5GQ+xRK40zegnk/NZb3LnQQT9Al7QvwUYEdQAApN7JvyUoGYzv4vFZICaFxC2EpkU8tcWLN2bFNRd2kwBw=="
-        length="27376371"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.22.0/Battery-Sensei.pkg" sparkle:edSignature="nKDb5GQ+xRK40zegnk/NZb3LnQQT9Al7QvwUYEdQAApN7JvyUoGYzv4vFZICaFxC2EpkU8tcWLN2bFNRd2kwBw==" length="27376371" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.23.0</title>
@@ -2195,11 +1882,7 @@
 </ul>
 <p>Marketing 1.22.0 → 1.23.0, build 116 → 117.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.23.0/Battery-Sensei.pkg"
-        sparkle:edSignature="26EEbAaeUyjGeXswAyf5tVI0Aqt/mwrUslFqTx7pf1yU6a4rw2lpf8U78MXql68FbyWpGxdpHwBwjxyjKUsGAQ=="
-        length="27337175"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.23.0/Battery-Sensei.pkg" sparkle:edSignature="26EEbAaeUyjGeXswAyf5tVI0Aqt/mwrUslFqTx7pf1yU6a4rw2lpf8U78MXql68FbyWpGxdpHwBwjxyjKUsGAQ==" length="27337175" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.23.1</title>
@@ -2219,11 +1902,7 @@
 <p>VERIFIED in <code>testAlertPollClosesChargingPhoneWarningAtSameLevelAndStops</code>, <code>testCaseRiseKeepsABudAlertOpen</code>, and <code>testClosesAlertWhenDeviceLevelRises</code>.</p>
 <p>Marketing 1.23.0 → 1.23.1, build 117 → 118.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.23.1/Battery-Sensei.pkg"
-        sparkle:edSignature="0OcGKNFqNXqjFYfOGsSkzw9geQUs800lDZop+rxjrrD8vgtlCObb5xxrp8/pbaVbgz8JtiwWVISCO9heNzKNAg=="
-        length="27397653"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.23.1/Battery-Sensei.pkg" sparkle:edSignature="0OcGKNFqNXqjFYfOGsSkzw9geQUs800lDZop+rxjrrD8vgtlCObb5xxrp8/pbaVbgz8JtiwWVISCO9heNzKNAg==" length="27397653" type="application/octet-stream"></enclosure>
     </item>
     <item>
       <title>Version 1.24.0</title>
@@ -2245,11 +1924,7 @@
 <p>VERIFIED in <code>BlackFridayOfferModelTests</code>.</p>
 <p>Marketing 1.23.1 → 1.24.0, build 118 → 119.</p>
 ]]></description>
-      <enclosure
-        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.24.0/Battery-Sensei.pkg"
-        sparkle:edSignature="3R2KxnjBm9UBU6mPQ8sE2glM3lX6fxsSQWQLE2sQIFI4xv5/6vQEiXgOBaa06Zid1U/KQSG7Z0xAnQ51ImPCBA=="
-        length="27496126"
-        type="application/octet-stream" />
+      <enclosure url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.24.0/Battery-Sensei.pkg" sparkle:edSignature="3R2KxnjBm9UBU6mPQ8sE2glM3lX6fxsSQWQLE2sQIFI4xv5/6vQEiXgOBaa06Zid1U/KQSG7Z0xAnQ51ImPCBA==" length="27496126" type="application/octet-stream"></enclosure>
     </item>
 
 
@@ -2332,4 +2007,7 @@
 
 
 </channel>
-</rss>
+</rss><!-- sparkle-signatures:
+edSignature: iMKszS+y5tEjX4c8XEnqbOhFd1UCBsN4lnXJuVOyWbnWx3wpmfd5njpI0P0HqQSnYZqpISw+4ex/j03QknYZBQ==
+length: 162327
+-->
