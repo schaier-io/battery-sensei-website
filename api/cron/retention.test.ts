@@ -59,6 +59,11 @@ describe('retention cron authorization', () => {
     expect(isCronAuthorized(request, 'different-secret-123456789')).toBe(false)
     expect(isCronAuthorized(request, undefined)).toBe(false)
     expect(isCronAuthorized(request, 'short')).toBe(false)
+
+    const missingScheme = new Request('https://battery-sensei.app/api/cron/retention', {
+      headers: { authorization: 'retention-secret-123456789' },
+    })
+    expect(isCronAuthorized(missingScheme, 'retention-secret-123456789')).toBe(false)
   })
 
   it('returns an authenticated count-only report through the HTTP endpoint', async () => {

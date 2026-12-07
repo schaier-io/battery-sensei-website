@@ -140,12 +140,18 @@ function isAllowedOrigin(origin: string | null): boolean {
 }
 
 function getClientIp(request: Request): string | null {
+  // Prefer x-real-ip: Vercel overwrites it at the edge, so it cannot be
+  // spoofed by the client. The leftmost x-forwarded-for entry is
+  // client-controlled behind other proxies — fallback only, otherwise a
+  // forged header would dodge the per-IP rate limit.
+  const realIp = request.headers.get('x-real-ip')?.trim()
+  if (realIp) return realIp
   const xff = request.headers.get('x-forwarded-for')
   if (xff) {
     const first = xff.split(',')[0]?.trim()
     if (first) return first
   }
-  return request.headers.get('x-real-ip')
+  return null
 }
 
 /**
