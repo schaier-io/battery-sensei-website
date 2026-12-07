@@ -35,10 +35,11 @@ export function isCronAuthorized(
   secret: string | undefined = process.env.CRON_SECRET,
 ): boolean {
   if (!secret || secret.length < 16) return false
-  const presented = request.headers.get('authorization')?.replace(/^Bearer /, '') ?? ''
+  const presented = request.headers.get('authorization') ?? ''
+  const expected = `Bearer ${secret}`
   // Hash both sides so a length mismatch cannot short-circuit the compare.
   const a = createHash('sha256').update(presented).digest()
-  const b = createHash('sha256').update(secret).digest()
+  const b = createHash('sha256').update(expected).digest()
   return timingSafeEqual(a, b)
 }
 

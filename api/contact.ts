@@ -144,7 +144,7 @@ function getClientIp(request: Request): string | null {
   // spoofed by the client. The leftmost x-forwarded-for entry is
   // client-controlled behind other proxies — fallback only, otherwise a
   // forged header would dodge the per-IP rate limit.
-  const realIp = request.headers.get('x-real-ip')
+  const realIp = request.headers.get('x-real-ip')?.trim()
   if (realIp) return realIp
   const xff = request.headers.get('x-forwarded-for')
   if (xff) {
