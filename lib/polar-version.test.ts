@@ -82,6 +82,7 @@ const PINNED_FILES: ReadonlyArray<
  */
 const VERSION_REMOVED_AT: Record<string, string> = {
   '2026-04': '2027-01-01',
+  '2026-10': '2027-04-01',
 }
 
 /** Runway to test and migrate before the pinned version disappears. */

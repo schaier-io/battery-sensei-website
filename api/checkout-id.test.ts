@@ -40,7 +40,7 @@ describe('GET /api/checkout/[id] organization migration', () => {
     // Both attempts carry the pinned API version. Recorded and asserted
     // outside the mock: fetchCheckoutLicense wraps the fetch in try/catch,
     // which would swallow an assertion thrown inside it.
-    expect(polarVersions).toEqual(['2026-04', '2026-04'])
+    expect(polarVersions).toEqual(['2026-10', '2026-10'])
   })
 
   it('does not use the legacy token for a transient new-org failure', async () => {
