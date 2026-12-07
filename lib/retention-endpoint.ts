@@ -1,4 +1,5 @@
 /** Daily, authenticated retention enforcement invoked by Vercel Cron. */
+import { createHash, timingSafeEqual } from 'node:crypto'
 import { db } from './db.js'
 import { getResendClient } from './resend.js'
 import {
@@ -34,7 +35,11 @@ export function isCronAuthorized(
   secret: string | undefined = process.env.CRON_SECRET,
 ): boolean {
   if (!secret || secret.length < 16) return false
-  return request.headers.get('authorization') === `Bearer ${secret}`
+  const presented = request.headers.get('authorization')?.replace(/^Bearer /, '') ?? ''
+  // Hash both sides so a length mismatch cannot short-circuit the compare.
+  const a = createHash('sha256').update(presented).digest()
+  const b = createHash('sha256').update(secret).digest()
+  return timingSafeEqual(a, b)
 }
 
 /**
