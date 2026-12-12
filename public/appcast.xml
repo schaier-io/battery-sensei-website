@@ -1948,6 +1948,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         length="27485229"
         type="application/octet-stream" />
     </item>
+    <item>
+      <title>Version 1.24.2</title>
+      <pubDate>Sat, 12 Dec 2026 15:57:40 +0000</pubDate>
+      <sparkle:version>121</sparkle:version>
+      <sparkle:shortVersionString>1.24.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:installationType>package</sparkle:installationType>
+      <description><![CDATA[
+<h1>1.24.2</h1>
+<h2>Performance and reliability</h2>
+<ul>
+<li>Battery and app power history use less memory, especially on Macs with months of recorded activity.</li>
+<li>Settings uses less CPU while open and releases more memory when closed.</li>
+<li>Charge history charts render faster on macOS 15 and later.</li>
+<li>Low battery warnings recheck the charge level and power source even when two readings share a timestamp.</li>
+</ul>
+<p>Marketing 1.24.1 → 1.24.2, build 120 → 121.</p>
+]]></description>
+      <enclosure
+        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.24.2/Battery-Sensei.pkg"
+        sparkle:edSignature="BrZG5wcCHUSP5O6JA+bsi6pnPdi7TZsq2hCKk1LfDnzt8sztEFHh5dOM7SjmQG+zdEw1N1YYxUvxsQC0bCNTDQ=="
+        length="27611876"
+        type="application/octet-stream" />
+    </item>
+
 
 
 
@@ -2031,6 +2056,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 0iR1LykCN/lX5J/XW+CRgt7SfjZY/ayiee46UF/p7aawzXGdNrT9nA308vyAs57jLhJ4KcnUWqDWSEKUc0IuAg==
-length: 163529
+edSignature: mMFhtdOmRTCwzs4ljNCOaXv0eG+IzfqsMFTZClGWs6SLThfjmPuytZPLmWwHbUlnilByzVleUj61CEOwdkOaDQ==
+length: 164756
 -->
