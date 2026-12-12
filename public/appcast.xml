@@ -1972,6 +1972,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         length="27611876"
         type="application/octet-stream" />
     </item>
+    <item>
+      <title>Version 1.24.3</title>
+      <pubDate>Sat, 12 Dec 2026 21:38:45 +0000</pubDate>
+      <sparkle:version>122</sparkle:version>
+      <sparkle:shortVersionString>1.24.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:installationType>package</sparkle:installationType>
+      <description><![CDATA[
+<h1>1.24.3</h1>
+<h2>Smoother scrolling</h2>
+<ul>
+<li>Scroll through Saga and the achievement gallery with fewer jumps as cards pass under the pointer.</li>
+<li>Fast trackpad flicks ease into the stretch at the top and bottom of the page. Reverse direction and the page follows your fingers immediately.</li>
+</ul>
+<p>Marketing 1.24.2 → 1.24.3, build 121 → 122.</p>
+]]></description>
+      <enclosure
+        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.24.3/Battery-Sensei.pkg"
+        sparkle:edSignature="Tkx7A+XWH0DW4JngC1ycXcfzemMHQvxSCKp+O2XxTX3AK0Yb3R30K7AlV3MyVnf+5TpYV6AW+W9irzO5g8fKBQ=="
+        length="27636766"
+        type="application/octet-stream" />
+    </item>
+
 
 
 
@@ -2056,6 +2079,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: mMFhtdOmRTCwzs4ljNCOaXv0eG+IzfqsMFTZClGWs6SLThfjmPuytZPLmWwHbUlnilByzVleUj61CEOwdkOaDQ==
-length: 164756
+edSignature: trjt39NjjJb7jmfcdG2tuSRMJb0OcQlhY5/4pZvjbl9bABQPjMU62/vuuzZi84cjF8UWdNAuQai3bVAD9PCPCA==
+length: 165861
 -->

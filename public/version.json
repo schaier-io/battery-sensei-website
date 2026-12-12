@@ -1,7 +1,7 @@
 {
-  "version": "1.24.2",
-  "publishedAt": "2026-12-12T15:57:40Z",
+  "version": "1.24.3",
+  "publishedAt": "2026-12-12T21:38:45Z",
   "minimumSystemVersion": "14.0",
   "downloadUrl": "/download/latest",
-  "releaseNotesUrl": "https://github.com/schaier-io/battery-sensei-releases/releases/tag/v1.24.2"
+  "releaseNotesUrl": "https://github.com/schaier-io/battery-sensei-releases/releases/tag/v1.24.3"
 }
