@@ -2016,6 +2016,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         length="27641507"
         type="application/octet-stream" />
     </item>
+    <item>
+      <title>Version 1.24.5</title>
+      <pubDate>Tue, 15 Dec 2026 03:16:18 +0000</pubDate>
+      <sparkle:version>124</sparkle:version>
+      <sparkle:shortVersionString>1.24.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:installationType>package</sparkle:installationType>
+      <description><![CDATA[
+<h1>1.24.5</h1>
+<h2>Setting up automatic low-battery alert dismissal</h2>
+<ul>
+<li>Battery Sensei now checks access again after you request it and when you return from System Settings.</li>
+<li>If access is missing on macOS 27.3, a three-step guide shows how to allow just Notification Center. Drag its icon into the file picker or click it to reveal the app in Finder.</li>
+<li>Choose <strong>Always</strong> for Notification Center to keep automatic dismissal working after temporary access expires.</li>
+<li>Settings now hides setup instructions after access is granted and flags permissions that cover your entire Mac.</li>
+</ul>
+<p>Marketing 1.24.4 → 1.24.5, build 123 → 124.</p>
+]]></description>
+      <enclosure
+        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.24.5/Battery-Sensei.pkg"
+        sparkle:edSignature="YhK30sBR+q4XmkEDO5Z4sgoaPnV3hJ7w5dAsCSnAD+/ydVwuXdPS+E89PI2vErJMxx7V6f6GJMmgLtjqidyyAw=="
+        length="27914291"
+        type="application/octet-stream" />
+    </item>
+
 
 
 
@@ -2102,6 +2127,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Jwm5VFpIjjTOCnRfejuah3wRsvhqDlhIltLWtafaDagtKZ+75iRu0Z1YrbKV9PQl+r9UuL1hFI3/pGC57Q4TAg==
-length: 166986
+edSignature: D77Yf84Kb8iDAFyk6Iw1PvNAbpB87eIFv2v2SVkbQ9SiWv3CQrfaJyXOw6/D9AZ679p1WL0PDd/FIp11jbK6Cg==
+length: 168411
 -->
