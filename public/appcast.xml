@@ -2065,6 +2065,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         length="28015612"
         type="application/octet-stream" />
     </item>
+    <item>
+      <title>Version 1.25.1</title>
+      <pubDate>Fri, 01 Jan 2027 22:56:23 +0000</pubDate>
+      <sparkle:version>126</sparkle:version>
+      <sparkle:shortVersionString>1.25.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:installationType>package</sparkle:installationType>
+      <description><![CDATA[
+<h1>1.25.1</h1>
+<h2>A clearer question about what Sensei sends</h2>
+<ul>
+<li>The question now has its own window with two choices. Battery warnings keep working while it is open.</li>
+<li><strong>No private telemetry</strong> is the default. It only sends generic setup information, such as the app and macOS version.</li>
+<li><strong>Send crash and problem reports</strong> also sends a report when Sensei crashes or has a problem, and anonymous usage counts. Reports can contain data from your Mac. We delete them after 90 days.</li>
+<li>The separate Off choice is gone. If you already chose Off, your Mac still sends nothing.</li>
+<li>If you already answered, Sensei does not ask again. You can change your choice in Settings, under General.</li>
+</ul>
+<p>Marketing 1.25.0 → 1.25.1, build 125 → 126.</p>
+]]></description>
+      <enclosure
+        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.25.1/Battery-Sensei.pkg"
+        sparkle:edSignature="9s9e4D3ywUiJUHjB594vSbr/ftKQWvp72WcClQDuS/D2GBFfpn+GM7GNeDgqXsn76Zc1i3NhZ+7CswxO+gfbDw=="
+        length="28049666"
+        type="application/octet-stream" />
+    </item>
+
 
 
 
@@ -2153,6 +2179,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: iD2MqHeYN6Nq9JvuRkBrqrbd76LaCTNxfCC9NpKLDZay5pGD7wdX8fv/hovbXV+7LPNaScq7NrGOoScPyDiSDA==
-length: 169927
+edSignature: YUIWeho2vl6JVFek2ge1OMok6QGldiqBaLnXVmNKuwwABmF1jXitF0Pi7Yr9ZbPBkl1YB9+hgu+THe+szhBLDQ==
+length: 171474
 -->
