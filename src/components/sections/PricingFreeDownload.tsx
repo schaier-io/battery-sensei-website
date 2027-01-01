@@ -5,6 +5,7 @@ import i18n from 'i18next'
 import { MacOnlyConfirmDialog } from '#/components/MacOnlyConfirm'
 import { detectIsMac } from '#/lib/use-is-mac'
 import { PRICING_CTA_BTN, PricingCardFooter } from '#/components/sections/PricingCardParts'
+import { startDownload, trackUmami } from '#/lib/umami'
 
 /**
  * Download for the Free card, with an optional email field.
@@ -96,10 +97,6 @@ export function FreeDownloadForm() {
   const isEmpty = trimmedEmail.length === 0
   const isValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmedEmail)
 
-  function startDownload() {
-    window.location.assign('/download/latest')
-  }
-
   /** Mac visitors go straight to the file; everyone else gets the
       macOS-only confirm first. Shared by the with-email and the
       empty-field paths so both behave identically once the (optional)
@@ -148,6 +145,7 @@ export function FreeDownloadForm() {
     } catch {
       // intentional: don't block download on network/api failure
     }
+    if (ok) trackUmami('newsletter_signup', { source: 'pricing-free' })
     setStatus(ok ? 'success' : 'error')
     // Platform check happens after the API ping so the email-capture
     // signup still lands even if the visitor cancels the download

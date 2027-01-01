@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Check, Lightbulb, Send } from 'lucide-react'
+import { trackUmami } from '#/lib/umami'
 
 type Status = 'idle' | 'sending' | 'sent' | 'error'
 
@@ -52,6 +53,7 @@ export function BoardSubmitForm() {
         return
       }
       setTicketId(data.ticketId ?? '')
+      trackUmami('feature_request_sent')
       setStatus('sent')
       setTitle('')
       setDetails('')

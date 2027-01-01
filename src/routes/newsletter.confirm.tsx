@@ -42,6 +42,7 @@ import { NewsletterResendForm } from '#/components/NewsletterResendForm'
 import { EnsoSpinner } from '#/components/zen/EnsoSpinner'
 import { Hanko } from '#/components/zen/Hanko'
 import { Reveal } from '#/components/zen/Reveal'
+import { trackUmami } from '#/lib/umami'
 
 type Search = {
   token?: string
@@ -136,6 +137,7 @@ function ConfirmPage() {
         typeof body?.redirectTo === 'string' && body.redirectTo.startsWith('/')
           ? body.redirectTo
           : '/newsletter/confirmed'
+      trackUmami('newsletter_confirmed')
       navigate({ to: redirectTo })
     } catch {
       busyRef.current = false

@@ -12,6 +12,7 @@ import { Reveal } from '#/components/zen/Reveal'
 import { SharedCardMock } from '#/components/zen/SharedCardMock'
 import { TRIAL_DAYS } from '#/lib/polar'
 import type { CardType } from '#/lib/referral'
+import { startDownload, trackUmami } from '#/lib/umami'
 
 type CardVariant = CardType | 'default'
 
@@ -53,6 +54,7 @@ export function FromSenseiPage({
   // way, so this never double-counts). Analytics must never block the
   // navigation, hence the swallow.
   const trackDownloadIntent = () => {
+    trackUmami('referral_download_click', { card: variant })
     try {
       track('referral_download_click', {
         card: variant,
@@ -123,7 +125,7 @@ export function FromSenseiPage({
               className="flex flex-col items-center justify-center gap-3 sm:flex-row"
             >
               <MacOnlyConfirm
-                onConfirm={() => window.location.assign(downloadUrl)}
+                onConfirm={() => startDownload(downloadUrl)}
               >
                 {({ onClick }) => (
                   <a

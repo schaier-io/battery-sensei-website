@@ -62,8 +62,8 @@ export const extended = (
     <P>
       Every panel above reads from local sources: IOKit for charge state,
       Apple’s power assertions API for per-app energy impact, the battery’s
-      own firmware counters for cycles and capacity. There’s no app telemetry,
-      cloud sync, or cloud account. When you choose to share a recap, macOS
+      own firmware counters for cycles and capacity. There’s no personalized
+      telemetry, cloud sync, or cloud account. When you choose to share a recap, macOS
       hands the image, caption, and a referral link with campaign tags to the
       destination you select; that destination then applies its own policy.
     </P>

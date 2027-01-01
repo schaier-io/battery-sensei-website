@@ -71,6 +71,6 @@ export const faqs = [
   {
     q: 'Is the calendar data sent anywhere?',
     a:
-      'No. EventKit access is on-device. Sensei never sees the events outside the process, and the process has no network connection for telemetry of any kind.',
+      'No. EventKit access is on-device. Calendar events never leave the app, and they are not part of the install count or of anything else you agree to share.',
   },
 ]
