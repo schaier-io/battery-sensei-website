@@ -13,29 +13,17 @@ import appCss from '../styles.css?url'
 import { FONT_FACE_CSS, FONT_PRELOADS } from '#/lib/fonts.generated'
 import { FAQ_ITEMS } from '#/components/sections/FAQ'
 import { RouteFade } from '#/components/RouteFade'
+import { UmamiAnalytics } from '#/components/UmamiAnalytics'
 import { I18nProvider } from '#/lib/i18n/I18nProvider'
 import i18n, { DEFAULT_LOCALE, HTML_LANG, isLocale, loadLocale, localeFromPath } from '#/lib/i18n'
 import { RouteErrorBoundary, RouteNotFound } from '#/components/CatchBoundary'
 import { LIFETIME_FALLBACK_DEFAULT, TRIAL_DAYS } from '#/lib/polar'
+import { redactObservabilityUrl } from '#/lib/observability-url'
 import { THEME_INIT_SCRIPT } from '#/lib/theme'
 
 const SITE_URL = 'https://www.battery-sensei.app'
 const SITE_OPERATOR = '41BIT LLC'
 const SOFTWARE_DEVELOPER = 'Sandro Thabiso Schaier'
-
-/** Keep referral ids, checkout ids, and campaign parameters out of Vercel
- * Analytics and Speed Insights. Aggregate route-level measurements are enough. */
-function redactObservabilityUrl<T extends { url: string }>(event: T): T {
-  try {
-    const url = new URL(event.url, SITE_URL)
-    url.pathname = url.pathname.replace(/^\/from\/[^/]+/, '/from/[id]')
-    url.search = ''
-    url.hash = ''
-    return { ...event, url: url.toString() }
-  } catch {
-    return event
-  }
-}
 
 // Title: 58 chars. Primary kw ("MacBook Battery") at the front, value-pop
 // after, brand at the end. Punctuation chosen to render as a compact title
@@ -392,6 +380,8 @@ function RootDocument({ children }: { children: React.ReactNode }) {
         {/* Vercel Web Analytics — cookieless, no PII, aggregate counts only.
             No-op outside Vercel (dev console logs a notice and does nothing). */}
         <Analytics beforeSend={redactObservabilityUrl} />
+        {/* Self-hosted Umami. Cookieless, off until VITE_UMAMI_HOST is set. */}
+        <UmamiAnalytics />
         {/* Vercel Speed Insights — Core Web Vitals from real visits.
             Cookieless, sampled, no PII. No-op outside production. */}
         <VercelSpeedInsights />

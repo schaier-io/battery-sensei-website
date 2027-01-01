@@ -22,7 +22,7 @@ const PAGE_DESC =
 // The §changes section promises this date tracks the notice, so it must
 // never be swapped for the footer's build-time site date. The label under
 // the title names the document to keep the two apart.
-const LAST_UPDATED = '2026-12-30'
+const LAST_UPDATED = '2027-01-01'
 
 /** Section order for the jump list. `anchor` must match the `<Block anchor>`
     below it; `key` is the i18n namespace the heading is read from. */

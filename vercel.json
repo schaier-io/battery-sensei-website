@@ -14,6 +14,10 @@
   },
   "rewrites": [
     {
+      "source": "/api/app-events",
+      "destination": "https://stats.41bit.io/api/send"
+    },
+    {
       "source": "/roadmap",
       "destination": "/api/feature-requests?page=roadmap"
     },
@@ -89,7 +93,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://api.producthunt.com https://i.ytimg.com; font-src 'self' data:; connect-src 'self' https://va.vercel-scripts.com; media-src 'self' blob:; frame-src https://buy.polar.sh https://sandbox.polar.sh https://polar.sh https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com https://stats.41bit.io; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://api.producthunt.com https://i.ytimg.com; font-src 'self' data:; connect-src 'self' https://va.vercel-scripts.com https://stats.41bit.io; media-src 'self' blob:; frame-src https://buy.polar.sh https://sandbox.polar.sh https://polar.sh https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
         }
       ]
     },

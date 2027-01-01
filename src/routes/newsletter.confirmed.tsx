@@ -21,6 +21,7 @@ import { MacOnlyConfirm } from '#/components/MacOnlyConfirm'
 import { NewsletterResendForm } from '#/components/NewsletterResendForm'
 import { Hanko } from '#/components/zen/Hanko'
 import { Reveal } from '#/components/zen/Reveal'
+import { startDownload } from '#/lib/umami'
 
 type Search = {
   status?: 'invalid' | 'error'
@@ -133,7 +134,7 @@ function ConfirmedPage() {
                 className="mt-8 flex flex-col items-center gap-3"
               >
                 <MacOnlyConfirm
-                  onConfirm={() => window.location.assign('/download/latest')}
+                  onConfirm={() => startDownload()}
                 >
                   {({ onClick }) => (
                     <a

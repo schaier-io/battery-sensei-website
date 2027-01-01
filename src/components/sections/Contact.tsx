@@ -10,6 +10,7 @@ import { Link } from '@tanstack/react-router'
 import { Trans, useTranslation } from 'react-i18next'
 import { Hanko } from '#/components/zen/Hanko'
 import { Reveal } from '#/components/zen/Reveal'
+import { trackUmami } from '#/lib/umami'
 
 type Topic = 'bug' | 'feature' | 'billing' | 'other'
 type Status = 'idle' | 'sending' | 'sent' | 'error'
@@ -60,6 +61,7 @@ export function Contact() {
         setStatus('error')
         return
       }
+      trackUmami('contact_sent', { topic })
       setStatus('sent')
       setName('')
       setEmail('')

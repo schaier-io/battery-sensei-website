@@ -9,6 +9,7 @@ import { Reveal } from '#/components/zen/Reveal'
 import { Nav } from '#/components/sections/Nav'
 import { Footer } from '#/components/sections/Footer'
 import { LicenseRevealCard } from '#/components/LicenseRevealCard'
+import { trackUmami } from '#/lib/umami'
 
 // How long to wait after the page lands before kicking off the ninja
 // animation. The longest existing Reveal delay is ~580ms (CTA bar), so
@@ -87,6 +88,7 @@ export function ThanksPage({ tier, kanji }: { tier: Tier; kanji: string }) {
     if (typeof window === 'undefined') return
     if (!checkoutId || purchaseTrackedRef.current) return
     purchaseTrackedRef.current = true
+    trackUmami('purchase_complete', { tier })
     try {
       track('purchase_complete', {
         tier,

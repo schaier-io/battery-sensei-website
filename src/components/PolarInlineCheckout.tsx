@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { AlertTriangle, Loader2 } from 'lucide-react'
+import { trackUmami } from '#/lib/umami'
 
 /**
  * Inline (non-modal) Polar checkout.
@@ -154,6 +155,18 @@ export function PolarInlineCheckout({ tier, discountCode, theme = 'light', curre
       cancelled = true
     }
   }, [tier, discountCode, theme, currency, i18n.language])
+
+  // A new discount code or currency loads the checkout again. Count a tier once.
+  const trackedTierRef = useRef<Tier | null>(null)
+
+  useEffect(() => {
+    if (phase === 'error') {
+      trackUmami('checkout_error', { tier })
+    } else if (phase === 'loaded' && trackedTierRef.current !== tier) {
+      trackedTierRef.current = tier
+      trackUmami('checkout_loaded', { tier })
+    }
+  }, [phase, tier])
 
   useEffect(() => {
     function onMessage(event: MessageEvent) {

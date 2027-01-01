@@ -36,7 +36,7 @@ export const faqs = [
   {
     q: 'Where does the data come from?',
     a:
-      'Entirely from the local history Battery Sensei records on your own Mac. No account, no sync, no telemetry: the recaps are computed on-device from your own samples.',
+      'Entirely from the local history Battery Sensei records on your own Mac. No account, no sync, no personalized telemetry: the recaps are computed on-device from your own samples.',
   },
   {
     q: 'How long until the first recap?',

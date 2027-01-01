@@ -248,7 +248,7 @@
       },
       "privacy": {
         "title": "Your data is yours",
-        "body": "No app telemetry or cloud sync. Your battery, calendar, and per-app energy data stays on your Mac. Only focused update, licensing, and actions you start use the network."
+        "body": "No personalized telemetry or cloud sync. Your battery, calendar, and per-app energy data stays on your Mac. The network is used only for updates, licensing, one anonymous install count, and actions you start."
       },
       "languages": {
         "title": "Which apps are draining your hours",
@@ -690,7 +690,7 @@
       "kicker": "Feature · 設定",
       "heading": "Short settings,",
       "headingItalic": "because there's nothing to sync.",
-      "body": "Menu-bar content, appearance, language, start at login. No cloud sync or app telemetry: Sensei does not upload battery, calendar, or per-app energy data. Network use is limited to updates, licensing, and support or feature actions you start.",
+      "body": "Menu-bar content, appearance, language, start at login. No cloud sync or personalized telemetry: Sensei does not upload battery, calendar, or per-app energy data. Network use is limited to updates, licensing, one anonymous install count, anything else you agree to share, and support or feature actions you start.",
       "mockupCaption": "Appearance, language, menu bar, startup.",
       "why": "Most settings screens grow into a second job. This one stays short on purpose. Sensitive app data lives on your Mac, so the main decisions are how Sensei looks and when it starts. Its few network services stay narrow and explicit."
     },
@@ -866,7 +866,7 @@
         "q": "Does Sensei send my data anywhere?",
         "a": [
           "**Your sensitive app data stays local.**",
-          "Sensei has no app telemetry, analytics SDK, crash reporter, or cloud account. Battery history, calendar titles, and per-app energy readings stay on your Mac. Updates, licensing, and feature or support actions you start use the named services in our Privacy notice."
+          "Sensei has no personalized telemetry and no cloud account. It counts your Mac once as an install, without an identifier, and sends crash reports and anonymous usage counts only if you agree. You can turn all of it off in Settings. Battery history, calendar titles, and per-app energy readings stay on your Mac. Updates, licensing, and feature or support actions you start use the named services in our Privacy notice."
         ]
       },
       {
@@ -1063,7 +1063,7 @@
       },
       "private": {
         "title": "Your app data stays local",
-        "body": "No app telemetry or cloud sync. Updates, licensing, and actions you start use only named services."
+        "body": "No personalized telemetry or cloud sync. Updates, licensing, one anonymous install count, and actions you start use only named services."
       }
     },
     "specStrip": "macOS 14+ · Apple Silicon & Intel · {{trial}} days free, no card · one-time {{price}} · 14-day refund."
@@ -1224,8 +1224,8 @@
       "doLabel": "What we do",
       "dontLabel": "What we don't",
       "do": {
-        "1": "Keep sensitive battery, calendar, and per-app energy data on your Mac. The app has no telemetry, analytics SDK, crash reporter, or cloud account.",
-        "2": "Measure site use with Vercel's cookieless analytics: aggregate and pseudonymous pageview and performance data, plus the limited custom events named below.",
+        "1": "Keep sensitive battery, calendar, and per-app energy data on your Mac. The app has no personalized telemetry and no cloud account. It counts your Mac once as an install and sends crash reports and anonymous usage counts only if you agree.",
+        "2": "Measure site use with two cookieless tools, Vercel's analytics and Umami, which we host ourselves: aggregate and pseudonymous pageview and performance data, plus the limited custom events named below.",
         "3": "Keep only data you submit or generate through site actions: signup, contact and feature-request details, pseudonymous votes, limited checkout or licensing references, and referral links you choose to share.",
         "4": "Use a small, named set of processors and independent controllers for hosting, payments, email, downloads, and licensing."
       },
@@ -1250,7 +1250,7 @@
         "kicker": "二 · The app",
         "heading": "What the macOS app does on your Mac",
         "p1": "Battery Sensei's core monitoring runs locally on your Mac. Battery and charging readings, calendar event titles, battery history, and per-app energy readings stay on-device and are not sent to 41BIT LLC or its service providers.",
-        "p2": "The app contains no telemetry, analytics SDK, crash reporter, advertising tracker, or cloud account. Local app data is not used to profile you or measure how you use the app.",
+        "p2": "The app has no personalized telemetry, advertising tracker, or cloud account. By default, it counts your Mac once as an install. That count contains the app version, the macOS version, and whether Sensei was already set up. It contains no identifier. The app asks before it sends anything. Only if you agree, it also sends crash reports and anonymous usage counts: active day and month, updates, finished setup, license activation, license status, and deletion of local data. Your user name and device identifiers are removed from crash reports, which we store in our database and delete 90 days after we receive them, unless a legal obligation or dispute requires us to keep one. A short technical summary of a crash also reaches us by email. The requests pass through battery-sensei.app and carry routine network data such as your IP address, which we do not store with the counts or the reports. You can change your choice or turn everything off in Settings, under General. We do not use any of this to profile you.",
         "p3": "The app does use the network for specific purposes: it checks the update feed at battery-sensei.app and downloads releases from GitHub; licensing is activated or validated through Polar; and feature requests, votes, or support actions you choose use battery-sensei.app. Those requests expose routine network metadata such as IP address and user-agent and send a license key or content you enter only when needed. Sharing a Battery Sensei card is also user-triggered: the image, caption, and a link containing your persistent app-generated Sensei referral code plus card or campaign parameters are handed to the macOS share service you select, which handles them under its own terms. None of these automatic requests includes your battery history, calendar titles, or per-app energy readings.",
         "p4": "Settings includes a Delete All Local Data control. It deletes Battery Sensei-controlled local history, preferences, app identity, saved device records, and local license and trial data, then quits the app. It does not delete Polar purchase, activation, or license records; website submissions; macOS permission decisions; or macOS's own charging state and system data."
       },
@@ -1269,7 +1269,7 @@
           "localeName": "Site preferences and board credential",
           "localeBody": "the first-party <0>bs_locale</0> cookie stores your selected language for one year. Local-storage entries <0>bs_theme</0> and <0>bs:currency</0> store explicit theme and currency choices. <0>bs_board_license</0> stores your license key on this device only if you enter it or receive it after checkout so the board can remember voting access. It is sent only in vote or validation POST bodies, never in a URL, header, or cookie.",
           "analyticsName": "Cookieless analytics and performance",
-          "analyticsBody": "Vercel Web Analytics records cookieless aggregate and pseudonymous pageview data using a daily request hash. Vercel Analytics does not retain the raw IP address; data points can include normalized URL or route, referrer, approximate location, device, OS, and browser. Before analytics is sent, we remove every query string and replace the dynamic Sensei code in /from/<id> with a generic route. Vercel Speed Insights records Core Web Vitals. Custom events contain only the purchased tier or referral-card variant, never a checkout id, referral code, campaign parameter, battery value, calendar title, or per-app energy reading. We do not use analytics for advertising or cross-site profiling. The analytics script checks this device's local storage for an entry named __va_attribution. We do not use the feature that creates it, so the script stores nothing there.",
+          "analyticsBody": "Vercel Web Analytics records cookieless aggregate and pseudonymous pageview data using a daily request hash. Vercel Analytics does not retain the raw IP address; data points can include normalized URL or route, referrer, approximate location, device, OS, and browser. Before analytics is sent, we remove every query string and replace the dynamic Sensei code in /from/<id> with a generic route. Vercel Speed Insights records Core Web Vitals. Custom events in Vercel Analytics contain only the purchased tier or referral-card variant, never a checkout id, referral code, campaign parameter, battery value, calendar title, or per-app energy reading. We do not use analytics for advertising or cross-site profiling. The Vercel script checks this device's local storage for an entry named __va_attribution. We do not use the feature that creates it, so the script stores nothing there. Umami, which we host ourselves, records the same kinds of page data with the same redaction, plus browser language and screen size. It also counts a few actions: the start of a download, checkout loading or failing and a completed purchase with the tier, a newsletter signup with the form used and its confirmation, a sent contact message with its topic, a sent feature request, and a download from a referral card with the card variant. It never receives your name, email address, license key, or what you write. Umami uses your IP address to work out an approximate location and a visitor code and does not store the address. The code changes every day, so we cannot follow you from one day to the next. Umami can show us the pages of a single pseudonymous visit. Its script checks local storage for an entry named umami.disabled and stores nothing there. If you set that entry yourself, Umami does not count you.",
           "signupName": "Email-signup data",
           "signupBody": "only if you submit the signup form: email address, page locale, signup source, IP address, user-agent, origin, timestamps, confirmation or unsubscribe state, and Resend contact ids used to manage delivery.",
           "contactName": "Contact and feature-board data",
@@ -1308,15 +1308,15 @@
         "intro": "We use a small set of named providers. Some process data for 41BIT LLC; Polar, GitHub, and Google/YouTube also act as independent controllers for their own customer-facing services. Some processing may occur in the United States or other countries. Where applicable law restricts a transfer, it may proceed only under a lawful mechanism applicable to that provider and destination, such as an adequacy decision or Standard Contractual Clauses. Contact <0>info@battery-sensei.app</0> to request information about, or a copy of, the relevant safeguards, subject to lawful redactions. Each role is described below. We do not sell data or share it with advertising networks.",
         "items": {
           "vercelName": "Vercel Inc.",
-          "vercelBody": "hosts the website, server functions, request logs, Vercel Web Analytics, and Speed Insights. Analytics receives redacted routes, cookieless daily request hashes, and limited event fields; hosting and security logs can still process full referral paths, campaign parameters, and routine connection metadata. Policy: <0>vercel.com/legal/privacy-policy</0>.",
+          "vercelBody": "hosts the website, server functions, request logs, Vercel Web Analytics, and Speed Insights. Analytics receives redacted routes, cookieless daily request hashes, and limited event fields; hosting and security logs can still process full referral paths, campaign parameters, and routine connection metadata. Policy: <0>vercel.com/legal/privacy-policy</0>. Our own Umami installation also runs on Vercel, with its database in the European Union, and receives the website data and the app counts described above.",
           "youtubeName": "YouTube (Google LLC)",
           "youtubeBody": "the video facade makes no request to YouTube before you press Play. If you press Play, the embedded player loads from youtube-nocookie.com and sends routine connection and device data, such as IP address, user-agent, referrer, and the video request, to Google/YouTube, which acts as an independent controller under its own terms. Policy: <0>policies.google.com/privacy</0>.",
           "polarName": "Polar Software, Inc.",
           "polarBody": "reseller and merchant of record for purchases, and an independent controller for its checkout and customer-facing services. For live price previews, our server sends Polar only a representative US, DE, or CZ pricing-region code and the requested currency, not the visitor's IP address or actual country. Polar handles billing, payment, tax, invoices, refunds, chargebacks, and license issuance; it also validates license keys used by the app and feature board. Polar collects card details directly; 41BIT LLC does not receive the full card number. Policy: <0>polar.sh/legal/privacy-policy</0>.",
           "resendName": "Resend (Plus Five Five, Inc.)",
-          "resendBody": "our email-delivery processor. It processes recipient addresses, message content, and delivery metadata for double-opt-in confirmations, Battery Sensei release, walkthrough, or product updates, contact confirmations, and feature-board notices. A pending Resend contact exists before confirmation but remains unsubscribed; update emails begin only after confirmation. Policy: <0>resend.com/legal/privacy-policy</0>.",
+          "resendBody": "our email-delivery processor. It processes recipient addresses, message content, and delivery metadata for double-opt-in confirmations, Battery Sensei release, walkthrough, or product updates, contact confirmations, and feature-board notices, and sends us the technical summaries of crash reports. A pending Resend contact exists before confirmation but remains unsubscribed; update emails begin only after confirmation. Policy: <0>resend.com/legal/privacy-policy</0>.",
           "postgresName": "Neon, LLC (a Databricks affiliate)",
-          "postgresBody": "our serverless PostgreSQL provider through the Vercel Marketplace. The EU-hosted database stores newsletter, contact, feature-request and moderation records, pseudonymous board votes, license-validation cache entries, and operational rate-limit records. It does not store full card numbers or raw feature-board license keys. Policy: <0>databricks.com/legal/privacynotice</0>."
+          "postgresBody": "our serverless PostgreSQL provider through the Vercel Marketplace. The EU-hosted database stores newsletter, contact, feature-request and moderation records, pseudonymous board votes, license-validation cache entries, operational rate-limit records, and crash reports from app users who agreed. It does not store full card numbers or raw feature-board license keys. Policy: <0>databricks.com/legal/privacynotice</0>."
         }
       },
       "retention": {
@@ -1328,7 +1328,7 @@
           "localName": "Local app and browser data",
           "localBody": "the app's Delete All Local Data control removes all local data controlled by Battery Sensei and then quits; Polar records, website submissions, macOS permissions, and system state remain outside that local deletion. Website language, theme, currency, and the board license key remain in your browser until you clear or change them; the board key is also removed when the app detects that it is invalid.",
           "analyticsName": "Analytics and performance data",
-          "analyticsBody": "retained under the configured retention settings of the applicable Vercel provider account. Those periods may change with the service plan or account configuration.",
+          "analyticsBody": "Vercel: retained under the configured retention settings of the applicable Vercel provider account. Those periods may change with the service plan or account configuration. Umami: records have no fixed deletion date.",
           "contactName": "Contact and feature-board records",
           "contactBody": "private support messages and non-public feature-submission data are deleted automatically 24 months after the last activity, unless a legal hold or legal obligation requires longer preservation. For approved public feature entries, submitter identity and private request metadata are anonymized after 24 months, while the public title, description, and aggregate vote count may remain on the board. Each feature-vote IP address is cleared after 30 days. Its keyed voter hash and request relation remain while the public feature entry exists to preserve the vote count and prevent duplicate votes, then are deleted with that entry. The separate pseudonymous LicenseVoter license-validation cache is deleted after 60 days of inactivity.",
           "purchaseName": "Purchase / fulfillment data",

@@ -8,6 +8,7 @@ import { Hanko } from '#/components/zen/Hanko'
 import { Reveal } from '#/components/zen/Reveal'
 import { Nav } from '#/components/sections/Nav'
 import { Footer } from '#/components/sections/Footer'
+import { trackUmami } from '#/lib/umami'
 
 const SITE_URL = 'https://www.battery-sensei.app'
 const PATH = '/walkthrough'
@@ -180,6 +181,7 @@ function WalkthroughNotifyForm() {
     } catch {
       // Keep the visitor on the form and show the existing error line.
     }
+    if (ok) trackUmami('newsletter_signup', { source: 'walkthrough-notify' })
     setStatus(ok ? 'success' : 'error')
   }
 
