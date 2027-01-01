@@ -52,6 +52,6 @@
 
 - Battery, calendar, and per-app energy history stays on the local Mac
 - No personalized telemetry, cloud sync, or cloud account
-- One anonymous install count per Mac; crash reports and anonymous usage counts only if you agree; all of it can be turned off in Settings
+- One anonymous install count per Mac; crash and problem reports and anonymous usage counts only if you agree; you can stop these in Settings
 - Update checks, licensing, feature-board actions, and sharing you choose use the services named in the privacy notice
 - License activation and periodic entitlement checks use Polar; no app login is required
