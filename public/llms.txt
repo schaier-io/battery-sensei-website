@@ -14,7 +14,7 @@ supports macOS 14 Sonoma or later on Apple Silicon and Intel.
 
 Privacy: battery, calendar, and per-app energy data stays on the device. No
 personalized telemetry, cloud account, or cloud sync. The app counts a Mac once
-as an install, without an identifier, and sends crash reports and anonymous
+as an install, without an identifier, and sends crash and problem reports and anonymous
 usage counts only if the user agrees. Update checks, licensing, feature-board
 actions, and sharing you choose use the services named in the privacy notice.
 

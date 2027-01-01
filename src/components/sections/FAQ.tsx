@@ -99,7 +99,7 @@ export const FAQ_ITEMS: ReadonlyArray<FaqItem> = [
     q: 'Does Sensei send my data anywhere?',
     a: [
       '**Your battery, app-energy, and calendar data stay on your Mac.**',
-      'Sensei uses network services for update checks and license activation. Actions you choose—such as downloads, checkout, support, or video playback—contact the services disclosed in the Privacy Policy. The macOS app has no personalized telemetry. It counts your Mac once as an install and sends crash reports and anonymous usage counts only if you agree.',
+      'Sensei uses network services for update checks and license activation. Actions you choose—such as downloads, checkout, support, or video playback—contact the services disclosed in the Privacy Policy. The macOS app has no personalized telemetry. It counts your Mac once as an install and sends crash and problem reports and anonymous usage counts only if you agree.',
     ],
   },
   {

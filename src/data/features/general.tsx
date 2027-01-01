@@ -26,7 +26,7 @@ export const extended = (
     <H2>What deliberately isn't here</H2>
     <P>
       No cloud account, sync settings, or personalized telemetry. Sensei counts
-      your Mac once as an install and sends crash reports and anonymous usage
+      your Mac once as an install and sends crash and problem reports and anonymous usage
       counts only if you agree.
       Battery, calendar, and per-app energy data stays on your Mac. Update
       checks, licensing, feature-board actions, and sharing you choose use the
