@@ -16,6 +16,11 @@
  *
  * Required env vars: DATABASE_URL, RESEND_API_KEY, CONTACT_INBOX_TO,
  * CONTACT_INBOX_FROM.
+ *
+ * Vercel Hobby allows 12 functions and all 12 exist, so vercel.json also
+ * rewrites the app's opt-in ingest endpoints here with `?ingest=`:
+ *   /api/telemetry      → lib/app-telemetry.ts
+ *   /api/crash-reports  → lib/app-crash-reports.ts
  */
 import { z } from 'zod'
 // Explicit `.js` extensions — Node ESM (`"type":"module"`) on Vercel
@@ -43,6 +48,14 @@ import {
   LIST_PAGE_SIZE,
   listPublicFeatureRequests,
 } from '../../lib/feature-board-list.js'
+import { NO_STORE, ingestEnabled } from '../../lib/app-ingest.js'
+import { POST as telemetryPOST } from '../../lib/app-telemetry.js'
+import { POST as crashReportPOST } from '../../lib/app-crash-reports.js'
+
+const INGEST_HANDLERS = new Map([
+  ['telemetry', telemetryPOST],
+  ['crash', crashReportPOST],
+])
 
 // Same durable windows as the contact form.
 const EMAIL_RATE_WINDOW_MS = 24 * 60 * 60 * 1000
@@ -127,6 +140,15 @@ function buildRequestRecord({
 }
 
 export async function GET(request: Request): Promise<Response> {
+  // Rewrites apply to every method: without this, GET /api/telemetry would
+  // answer with the cacheable public board list.
+  if (new URL(request.url).searchParams.has('ingest')) {
+    // While switched off, stay indistinguishable from a missing route.
+    return ingestEnabled()
+      ? json({ error: 'method_not_allowed' }, 405, { ...NO_STORE, allow: 'POST' })
+      : json({ error: 'not_found' }, 404, NO_STORE)
+  }
+
   const url = new URL(request.url)
   // /roadmap is rewritten here (vercel.json). Dynamic import: the SSR bundle
   // loads only for page renders, never for the JSON list.
@@ -159,6 +181,12 @@ export async function HEAD(request: Request): Promise<Response> {
 }
 
 export async function POST(request: Request): Promise<Response> {
+  const ingest = new URL(request.url).searchParams.get('ingest')
+  if (ingest !== null) {
+    const handler = INGEST_HANDLERS.get(ingest)
+    return handler ? handler(request) : json({ error: 'not_found' }, 404, NO_STORE)
+  }
+
   // /roadmap is rewritten here for GET only. A POST to the page URL must not
   // reach the submit path.
   if (new URL(request.url).searchParams.has('page')) {
