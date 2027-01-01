@@ -24,7 +24,7 @@ const POLAR_API_BASE =
  * if a call site loses the pin, or if the pin nears the date Polar
  * removes it.
  */
-const POLAR_API_VERSION = '2026-04'
+const POLAR_API_VERSION = '2026-10'
 
 const NEW_CUSTOMER_PORTAL_URL = 'https://polar.sh/41bit-llc/portal'
 const LEGACY_CUSTOMER_PORTAL_URL = 'https://polar.sh/schaier-io/portal/overview'

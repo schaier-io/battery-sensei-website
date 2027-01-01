@@ -134,7 +134,7 @@
     "items": {
       "alerts": "Alertes intelligentes de batterie faible",
       "handoffs": "Infos au branchement et débranchement",
-      "chargeLimit": "Limite de charge 80 %",
+      "chargeLimit": "Limite de charge 85 %",
       "travelMode": "Mode voyage",
       "cycle": "Cycles et capacité",
       "watts": "Watts de charge en direct",
@@ -179,8 +179,9 @@
     "chargeLimit": {
       "title": "Limite de charge",
       "titleSub": "avec le Mode voyage",
-      "body": "Les batteries lithium-ion vieillissent plus vite quand elles restent à 100 %. Choisissez une limite (80 % est le réglage doux par défaut) ; Sensei la maintient en arrière-plan. Vous prenez l'avion demain ? Un clic lance la charge à 100 %, puis votre limite revient après le voyage.",
+      "body": "Les batteries lithium-ion vieillissent plus vite quand elles restent à 100 %. Choisissez une limite (85 % est le réglage doux par défaut) ; Sensei la maintient en arrière-plan. Vous prenez l'avion demain ? Un clic lance la charge à 100 %, puis votre limite revient après le voyage.",
       "scaleLabel": "Limite de charge",
+      "recommended": "Recommandé",
       "travelLabel": "Mode voyage",
       "travelHint": "monte à 100 % juste pour le voyage"
     },
@@ -188,12 +189,16 @@
       "title": "Un coup d'œil, tout ce qui compte",
       "body": "Charge, source, watts entrants ou sortants, temps restant. Tout est là, d'un seul regard. Pas d'icône dans le Dock. Pas de bruit de notification. Rien à cliquer si vous n'en avez pas envie. Vous savez où vous en êtes sans vérifier deux fois.",
       "timeLeft": "1 h 52 restantes",
-      "chargingTo": "Charge jusqu'à 80 %",
+      "chargingTo": "Charge jusqu'à 85 %",
       "source": "Source",
       "powerAdapter": "Adaptateur secteur",
       "cycles": "Cycles",
-      "chargeLimitOn": "Limite de charge · 80 %",
-      "on": "ON"
+      "chargeLimitOn": "Limite de charge · 85 %",
+      "on": "ON",
+      "menuOpen": "Ouvrir Battery Sensei",
+      "menuPause": "Mettre les alertes en pause",
+      "menuLowPower": "Activer le Low Power Mode",
+      "menuTravel": "Mode voyage"
     },
     "meetings": {
       "title": "Réunions sans coupure.",
@@ -243,7 +248,7 @@
       },
       "privacy": {
         "title": "Vos données vous appartiennent",
-      "body": "Pas de compte cloud ni de télémétrie intégrée. Les données sensibles de batterie, de calendrier et de consommation énergétique par app restent sur votre Mac ; les mises à jour, les licences et les actions que vous déclenchez utilisent les services nommés dans l'avis de confidentialité."
+        "body": "Pas de compte cloud ni de télémétrie intégrée. Les données sensibles de batterie, de calendrier et de consommation énergétique par app restent sur votre Mac ; les mises à jour, les licences et les actions que vous déclenchez utilisent les services nommés dans l'avis de confidentialité."
       },
       "languages": {
         "title": "Les apps qui vident vos heures de batterie",
@@ -581,7 +586,7 @@
       "kicker": "Fonctionnalité · 旅",
       "heading": "Mode voyage.",
       "headingItalic": "Charge complète pour partir. Retour à votre limite ensuite.",
-      "body": "Normalement, Sensei maintient la charge à la limite que vous choisissez (80 % recommandé) pour que la batterie vieillisse plus lentement. La veille d'un vol, activez Mode voyage : Sensei suspend la limite, charge à 100 %, passe à des alertes de batterie faible plus strictes (30 % / 15 % / 5 %) et met en pause la Recharge optimisée de la batterie d'Apple. Le lendemain matin à 9 h, votre limite habituelle revient toute seule. Aucun rappel à programmer, aucune batterie bloquée à 100 % pendant des semaines.",
+      "body": "Normalement, Sensei maintient la charge à la limite que vous choisissez (85 % recommandé) pour que la batterie vieillisse plus lentement. La veille d'un vol, activez Mode voyage : Sensei suspend la limite, charge à 100 %, passe à des alertes de batterie faible plus strictes (30 % / 15 % / 5 %) et met en pause la Recharge optimisée de la batterie d'Apple. Le lendemain matin à 9 h, votre limite habituelle revient toute seule. Aucun rappel à programmer, aucune batterie bloquée à 100 % pendant des semaines.",
       "mockupCaption": "Limite suspendue à 100 %. Réinitialisation demain à 9 h.",
       "why": "Les batteries lithium-ion vieillissent plus vite quand on les laisse à 100 %. Le classique « je charge avant de partir et j'oublie » laisse le MacBook à pleine charge pendant des semaines, ce qui accélère l'usure des cellules. La réinitialisation à 9 h, c'est le filet de sécurité : même si vous oubliez, la limite revient."
     },
@@ -810,7 +815,8 @@
         }
       ]
     },
-    "alreadyBought": "Déjà acheté ? Ouvrez Sensei → Réglages → Pro, puis collez votre clé."
+    "alreadyBought": "Déjà acheté ? Ouvrez Sensei → Réglages → Pro, puis collez votre clé.",
+    "terms": "<0>Paiement sécurisé avec Polar</0> · <1>Satisfait ou remboursé pendant 14 jours</1>, sans justification."
   },
   "faq": {
     "kicker": "Questions · 問答",
@@ -851,7 +857,7 @@
       {
         "q": "Comment marche la limite de charge ?",
         "a": [
-          "Sensei arrête la charge au niveau que vous choisissez. Par défaut **80 %** : batterie plus froide, durée de vie plus longue.",
+          "Sensei arrête la charge au niveau que vous choisissez. Par défaut **85 %** : batterie plus froide, durée de vie plus longue.",
           "Le Mode voyage se lance en un clic. Sensei monte à 100 % **à pleine vitesse**, sans ralentissement macOS sur les 20 derniers pour cent.",
           "Votre limite normale revient le lendemain matin à 9 h."
         ]
@@ -1132,7 +1138,8 @@
     "managePurchase": "Gérer l'achat",
     "copyright": "© {{year}} Sandro Thabiso Schaier · Battery Sensei",
     "lastUpdated": "Site mis à jour le {{date}}",
-    "roadmap": "Feuille de route"
+    "roadmap": "Feuille de route",
+    "refunds": "Remboursements"
   },
   "checkout": {
     "kicker": "Paiement · 会計",
@@ -1262,7 +1269,7 @@
           "localeName": "Préférences du site et justificatif du tableau",
           "localeBody": "Le cookie propriétaire <0>bs_locale</0> conserve pendant un an la langue choisie. Les entrées de stockage local <0>bs_theme</0> et <0>bs:currency</0> conservent vos choix explicites de thème et de devise. <0>bs_board_license</0> conserve votre clé de licence sur cet appareil uniquement si vous la saisissez ou la recevez après l'achat, afin de mémoriser votre droit de vote. Elle n'est envoyée que dans le corps des requêtes POST de vote ou de validation, jamais dans une URL, un en-tête ou un cookie.",
           "analyticsName": "Analytics et performances sans cookies",
-          "analyticsBody": "Vercel Web Analytics enregistre sans cookies des données agrégées et pseudonymes de pages vues au moyen d'un hachage quotidien de la requête. Vercel Analytics ne conserve pas l'adresse IP brute ; les données peuvent inclure l'URL ou la route normalisée, le référent, une localisation approximative, l'appareil, le système d'exploitation et le navigateur. Avant l'envoi des analytics, nous supprimons toutes les chaînes de requête et remplaçons le code Sensei dynamique de /from/<id> par une route générique. Vercel Speed Insights enregistre les Core Web Vitals. Les événements personnalisés ne contiennent que la formule achetée ou la variante de carte de parrainage, jamais d'identifiant de paiement, de code de parrainage, de paramètre de campagne, de valeur de batterie, de titre de calendrier ni de mesure énergétique par app. Nous n'utilisons pas les analytics pour la publicité ou le profilage intersites.",
+          "analyticsBody": "Vercel Web Analytics enregistre sans cookies des données agrégées et pseudonymes de pages vues au moyen d'un hachage quotidien de la requête. Vercel Analytics ne conserve pas l'adresse IP brute ; les données peuvent inclure l'URL ou la route normalisée, le référent, une localisation approximative, l'appareil, le système d'exploitation et le navigateur. Avant l'envoi des analytics, nous supprimons toutes les chaînes de requête et remplaçons le code Sensei dynamique de /from/<id> par une route générique. Vercel Speed Insights enregistre les Core Web Vitals. Les événements personnalisés ne contiennent que la formule achetée ou la variante de carte de parrainage, jamais d'identifiant de paiement, de code de parrainage, de paramètre de campagne, de valeur de batterie, de titre de calendrier ni de mesure énergétique par app. Nous n'utilisons pas les analytics pour la publicité ou le profilage intersites. Le script d'analytics vérifie si le stockage local de cet appareil contient une entrée nommée __va_attribution. Nous n'utilisons pas la fonction qui la crée ; le script n'y enregistre donc rien.",
           "signupName": "Données d'inscription par e-mail",
           "signupBody": "Uniquement si vous envoyez le formulaire d'inscription : adresse e-mail, langue de la page, source de l'inscription, adresse IP, user-agent, origine, horodatages, état de confirmation ou de désinscription et identifiants de contact Resend nécessaires à la livraison.",
           "contactName": "Données de contact et du tableau des fonctionnalités",
@@ -1485,5 +1492,19 @@
     "light": "Clair",
     "system": "Suivre le système",
     "dark": "Sombre"
+  },
+  "blackFriday": {
+    "label": "Black Friday",
+    "headline": "Lifetime à moitié prix",
+    "priceLine": "<0>{{discounted}}</0> au lieu de <1>{{original}}</1>",
+    "cta": "Obtenir Lifetime",
+    "copyLabel": "Copier le code {{code}}",
+    "copied": "Code copié",
+    "copiedShort": "Copié",
+    "dismiss": "Masquer l’offre Black Friday",
+    "pill": "Black Friday −50 %",
+    "navBadge": "−50 %",
+    "appliedShort": "Appliqué au paiement. Le code sert de secours.",
+    "applied": "Prix Black Friday appliqué automatiquement. Utilisez le code si Polar le demande."
   }
 }

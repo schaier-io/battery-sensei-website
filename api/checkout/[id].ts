@@ -64,7 +64,7 @@
  * if a call site loses the pin, or if the pin nears the date Polar
  * removes it.
  */
-const POLAR_API_VERSION = '2026-04'
+const POLAR_API_VERSION = '2026-10'
 
 const POLAR_API_BASE = process.env.POLAR_API_BASE ?? 'https://api.polar.sh'
 const FRESHNESS_MS = 15 * 60 * 1000 // 15 minutes

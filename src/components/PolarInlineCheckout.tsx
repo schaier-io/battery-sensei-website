@@ -86,6 +86,14 @@ function isPolarMessage(value: unknown): value is PolarMessage {
   )
 }
 
+function isSameOrigin(url: string): boolean {
+  try {
+    return new URL(url, window.location.href).origin === window.location.origin
+  } catch {
+    return false
+  }
+}
+
 export function PolarInlineCheckout({ tier, discountCode, theme = 'light', currency }: Props) {
   const { t, i18n } = useTranslation()
   const [phase, setPhase] = useState<Phase>('creating')
@@ -158,7 +166,9 @@ export function PolarInlineCheckout({ tier, discountCode, theme = 'light', curre
         setPhase('confirmed')
       } else if (data.event === 'success') {
         setPhase('success')
-        if (data.redirect && data.successURL) {
+        // success_url is configured server-side to our own /thanks/* page;
+        // refuse anything the iframe message points off-site.
+        if (data.redirect && data.successURL && isSameOrigin(data.successURL)) {
           window.location.assign(data.successURL)
         }
       }

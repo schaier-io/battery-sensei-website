@@ -134,7 +134,7 @@
     "items": {
       "alerts": "Smart low-battery alerts",
       "handoffs": "Plug & unplug updates",
-      "chargeLimit": "80% charge limit",
+      "chargeLimit": "85% charge limit",
       "travelMode": "Travel Mode",
       "cycle": "Cycle count & capacity",
       "watts": "Live charging watts",
@@ -179,8 +179,9 @@
     "chargeLimit": {
       "title": "Charge limit",
       "titleSub": "with Travel Mode",
-      "body": "Lithium-ion batteries age faster when they sit at 100%. Pick a cap (80% is the gentle default); Sensei holds it in the background. Flying tomorrow? One tap tops up to 100%, then your cap returns after the trip.",
+      "body": "Lithium-ion batteries age faster when they sit at 100%. Pick a cap (85% is the gentle default); Sensei holds it in the background. Flying tomorrow? One tap tops up to 100%, then your cap returns after the trip.",
       "scaleLabel": "Charge limit",
+      "recommended": "Recommended",
       "travelLabel": "Travel Mode",
       "travelHint": "tops up to 100% just for the trip"
     },
@@ -188,12 +189,16 @@
       "title": "One glance, the whole story",
       "body": "Charge, source, watts in or out, time left. The whole picture at a glance. No dock icon. No notification noise. Nothing to click unless you want to. Stay current without checking twice.",
       "timeLeft": "1h 52m left",
-      "chargingTo": "Charging to 80%",
+      "chargingTo": "Charging to 85%",
       "source": "Source",
       "powerAdapter": "Power adapter",
       "cycles": "Cycles",
-      "chargeLimitOn": "Charge limit · 80%",
-      "on": "ON"
+      "chargeLimitOn": "Charge limit · 85%",
+      "on": "ON",
+      "menuOpen": "Open Battery Sensei",
+      "menuPause": "Pause warnings",
+      "menuLowPower": "Turn on Low Power Mode",
+      "menuTravel": "Travel Mode"
     },
     "meetings": {
       "title": "Meetings, met.",
@@ -581,7 +586,7 @@
       "kicker": "Feature · 旅",
       "heading": "Travel Mode.",
       "headingItalic": "Full charge for the trip. Back to your cap after.",
-      "body": "Sensei normally holds your charge at the cap you set (80% suggested) so the battery ages slower. The night before a flight, tap Travel Mode. Sensei lifts the cap, charges to 100%, switches to stricter low-battery warnings (30% / 15% / 5%), and pauses Apple's Optimized Battery Charging. The next morning at 9 AM your normal limit comes back automatically. No reminder to undo it. No battery sitting at 100% for weeks.",
+      "body": "Sensei normally holds your charge at the cap you set (85% suggested) so the battery ages slower. The night before a flight, tap Travel Mode. Sensei lifts the cap, charges to 100%, switches to stricter low-battery warnings (30% / 15% / 5%), and pauses Apple's Optimized Battery Charging. The next morning at 9 AM your normal limit comes back automatically. No reminder to undo it. No battery sitting at 100% for weeks.",
       "mockupCaption": "Limit lifted to 100%. Auto-resets tomorrow at 9 AM.",
       "why": "Lithium-ion batteries age faster when held at 100%. A typical \"top up before a trip and forget\" leaves a MacBook at full charge for weeks, measurably aging the cells. The 9 AM auto-reset is the safety net: even if you forget, the cap returns."
     },
@@ -810,7 +815,8 @@
         }
       ]
     },
-    "alreadyBought": "Already bought? Open Sensei → Settings → Pro, then paste your key."
+    "alreadyBought": "Already bought? Open Sensei → Settings → Pro, then paste your key.",
+    "terms": "<0>Pay securely with Polar</0> · <1>14-day money-back guarantee</1>, no questions asked."
   },
   "faq": {
     "kicker": "Questions · 問答",
@@ -851,7 +857,7 @@
       {
         "q": "How does the charge limit work?",
         "a": [
-          "Sensei stops the charge at the level you pick. Default is **80%**: cooler battery, longer life.",
+          "Sensei stops the charge at the level you pick. Default is **85%**: cooler battery, longer life.",
           "Travel Mode is one click. Sensei tops up to 100% **at full speed**, with no macOS slowdown on the last 20%.",
           "Your normal limit returns the next morning at 9 AM."
         ]
@@ -1132,7 +1138,8 @@
     "managePurchase": "Manage purchase",
     "copyright": "© {{year}} Sandro Thabiso Schaier · Battery Sensei",
     "lastUpdated": "Site updated {{date}}",
-    "roadmap": "Roadmap"
+    "roadmap": "Roadmap",
+    "refunds": "Refunds"
   },
   "checkout": {
     "kicker": "Checkout · 会計",
@@ -1262,7 +1269,7 @@
           "localeName": "Site preferences and board credential",
           "localeBody": "the first-party <0>bs_locale</0> cookie stores your selected language for one year. Local-storage entries <0>bs_theme</0> and <0>bs:currency</0> store explicit theme and currency choices. <0>bs_board_license</0> stores your license key on this device only if you enter it or receive it after checkout so the board can remember voting access. It is sent only in vote or validation POST bodies, never in a URL, header, or cookie.",
           "analyticsName": "Cookieless analytics and performance",
-          "analyticsBody": "Vercel Web Analytics records cookieless aggregate and pseudonymous pageview data using a daily request hash. Vercel Analytics does not retain the raw IP address; data points can include normalized URL or route, referrer, approximate location, device, OS, and browser. Before analytics is sent, we remove every query string and replace the dynamic Sensei code in /from/<id> with a generic route. Vercel Speed Insights records Core Web Vitals. Custom events contain only the purchased tier or referral-card variant, never a checkout id, referral code, campaign parameter, battery value, calendar title, or per-app energy reading. We do not use analytics for advertising or cross-site profiling.",
+          "analyticsBody": "Vercel Web Analytics records cookieless aggregate and pseudonymous pageview data using a daily request hash. Vercel Analytics does not retain the raw IP address; data points can include normalized URL or route, referrer, approximate location, device, OS, and browser. Before analytics is sent, we remove every query string and replace the dynamic Sensei code in /from/<id> with a generic route. Vercel Speed Insights records Core Web Vitals. Custom events contain only the purchased tier or referral-card variant, never a checkout id, referral code, campaign parameter, battery value, calendar title, or per-app energy reading. We do not use analytics for advertising or cross-site profiling. The analytics script checks this device's local storage for an entry named __va_attribution. We do not use the feature that creates it, so the script stores nothing there.",
           "signupName": "Email-signup data",
           "signupBody": "only if you submit the signup form: email address, page locale, signup source, IP address, user-agent, origin, timestamps, confirmation or unsubscribe state, and Resend contact ids used to manage delivery.",
           "contactName": "Contact and feature-board data",
@@ -1485,5 +1492,19 @@
     "light": "Light",
     "system": "Match system",
     "dark": "Dark"
+  },
+  "blackFriday": {
+    "label": "Black Friday",
+    "headline": "Lifetime is 50% off",
+    "priceLine": "<0>{{discounted}}</0> instead of <1>{{original}}</1>",
+    "cta": "Get Lifetime",
+    "copyLabel": "Copy code {{code}}",
+    "copied": "Code copied",
+    "copiedShort": "Copied",
+    "dismiss": "Hide the Black Friday offer",
+    "pill": "Black Friday −50%",
+    "navBadge": "−50%",
+    "appliedShort": "Applied at checkout. The code is a backup.",
+    "applied": "Black Friday price applied automatically. Use the code if Polar asks for one."
   }
 }
