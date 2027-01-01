@@ -80,7 +80,7 @@ in Vercel against the public privacy notice. Polar purchase retention remains
 under Polar's independent policy and applicable accounting law.
 
 Umami is self-hosted and never expires its records, and this job does not reach
-its database. The public privacy notice says that they have no fixed deletion
-date. Update the notice first if you add a deletion schedule.
+its database. The public privacy notice says that we keep these anonymized
+statistics. Update the notice first if you add a deletion schedule.
 
 Reference: [Vercel Cron management](https://vercel.com/docs/cron-jobs/manage-cron-jobs).

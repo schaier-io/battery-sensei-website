@@ -3,7 +3,7 @@ import { redactObservabilityUrl } from '#/lib/observability-url'
 /**
  * Self-hosted Umami, next to Vercel Web Analytics. It sets no cookies and is
  * off until VITE_UMAMI_HOST is set at build time, for example
- * https://stats.41bit.io. That host must also be in the Content-Security-Policy
+ * https://41bit-stats.vercel.app. That host must also be in the Content-Security-Policy
  * in vercel.json. The website id is public; scripts/umami-setup.mjs in
  * the 41bit-website repo creates the website under the same id.
  */
