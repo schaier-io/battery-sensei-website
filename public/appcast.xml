@@ -2040,6 +2040,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         length="27914291"
         type="application/octet-stream" />
     </item>
+    <item>
+      <title>Version 1.25.0</title>
+      <pubDate>Fri, 01 Jan 2027 22:02:56 +0000</pubDate>
+      <sparkle:version>125</sparkle:version>
+      <sparkle:shortVersionString>1.25.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:installationType>package</sparkle:installationType>
+      <description><![CDATA[
+<h1>1.25.0</h1>
+<h2>You choose what Sensei shares</h2>
+<ul>
+<li>After this update, Battery Sensei asks once what it may share. Nothing is sent before you answer.</li>
+<li>There is no personalized telemetry. By default, Sensei counts your Mac once as an install: app version, macOS version, and whether Sensei was already set up. The count has no identifier.</li>
+<li>If you agree, Sensei also sends crash reports and anonymous usage counts, such as that it ran today. Your user name and device identifiers are removed from crash reports.</li>
+<li>Battery, calendar, and per-app energy history stays on your Mac with every choice.</li>
+<li>You can change your choice or turn sharing off in Settings, under General.</li>
+</ul>
+<p>Marketing 1.24.5 → 1.25.0, build 124 → 125.</p>
+]]></description>
+      <enclosure
+        url="https://github.com/schaier-io/battery-sensei-releases/releases/download/v1.25.0/Battery-Sensei.pkg"
+        sparkle:edSignature="Qr92heRxgM+10CaghoXZFw1rTCZvh5LM/ZdfV8SioXW4jskh7oLOB+AkYokzhnvCi56XnmqOxMGU8WsSkf6bBA=="
+        length="28015612"
+        type="application/octet-stream" />
+    </item>
+
 
 
 
@@ -2127,6 +2153,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: D77Yf84Kb8iDAFyk6Iw1PvNAbpB87eIFv2v2SVkbQ9SiWv3CQrfaJyXOw6/D9AZ679p1WL0PDd/FIp11jbK6Cg==
-length: 168411
+edSignature: iD2MqHeYN6Nq9JvuRkBrqrbd76LaCTNxfCC9NpKLDZay5pGD7wdX8fv/hovbXV+7LPNaScq7NrGOoScPyDiSDA==
+length: 169927
 -->
